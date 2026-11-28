@@ -1164,6 +1164,17 @@ GTRENDS_DENY = re.compile(
     #   与 #53（"cox"，并购新闻里的 $2 Billion 误放）一样只加固定短语
     #   "wlfi"；gate 里的 $+数字保留，真实价格热搜不受影响。---
     r"|wlfi"
+    # --- 2026-11-28 补：第 59 次漏网（本轮 "target hours today"，首条新闻是
+    #   NBC Chicago "Target, Walmart, TJ Maxx store and mall hours for
+    #   Black Friday in the Chicago area"，黑五门店营业时间查询，新闻标题里的
+    #   "store ... hours for Black Friday" 通过了 gate，冲进首页时间线与热点。
+    #   门店营业时间查询没有商品、没有需求信号，不是选品信号。同 #48（"is
+    #   cvs open on thanksgiving"）、#54（"what time does old navy open on
+    #   black friday"）一样是节假日门店营业类热搜的变体。只加 "hours today"
+    #   与 "store hours" 固定短语——"walmart hours today"、"target store
+    #   hours" 等变体一并拦住；gate 里的 black friday 与 store 保留，真实
+    #   购物季热搜不受影响。---
+    r"|hours\s+today|store\s+hours"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
