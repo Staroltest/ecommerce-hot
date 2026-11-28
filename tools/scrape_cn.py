@@ -1175,6 +1175,15 @@ GTRENDS_DENY = re.compile(
     #   hours" 等变体一并拦住；gate 里的 black friday 与 store 保留，真实
     #   购物季热搜不受影响。---
     r"|hours\s+today|store\s+hours"
+    # --- 2026-11-28 补：第 60 次漏网（未遂，本轮 "julianne hough"，首条新闻是
+    #   Glamour "Julianne Hough Dancing With the Stars Fashion"，名人参加《与星
+    #   共舞》的穿搭新闻，新闻标题里的 "fashion" 既救回了人名规则、又通过了
+    #   gate。名人穿搭新闻不是选品信号，入库前于 feed 阶段拦下，未进 store。
+    #   同 #19（jennifer lawrence，Beauty Inc Awards）、#41（natalie
+    #   portman，名人穿搭导购）、#44（fatima bosch，选美冠军妆容）一样是
+    #   名人热搜。只加人名 "julianne hough"；gate 里的 fashion 保留，真实
+    #   时尚爆款热搜不受影响。---
+    r"|julianne\s+hough"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
