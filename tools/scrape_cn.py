@@ -1184,6 +1184,17 @@ GTRENDS_DENY = re.compile(
     #   名人热搜。只加人名 "julianne hough"；gate 里的 fashion 保留，真实
     #   时尚爆款热搜不受影响。---
     r"|julianne\s+hough"
+    # --- 2026-11-29 补：第 61 次漏网（本轮 "lax"，首条新闻是 Yahoo
+    #   "Traveler says a Los Angeles airport bar added 20% to his $120.25
+    #   tab, then asked him to tip again"，洛杉矶机场酒吧多收 20% 账单费再
+    #   索小费的旅行消费纠纷新闻，新闻标题里的 "$120.25" 被 $+数字规则当成
+    #   商品价格信号，既救回了单字标题规则、又通过了 gate，冲进热点第 3 位。
+    #   同 #30（失业救济金 "$2.1 million"）、#32（年薪 "$323,000"）、#33
+    #   （票房 "$70 million"）、#56/57（彩票 "$673 Million"、银行 "$6
+    #   billion"）、#58（代币换仓 "$20M"）一样是新闻标题里的 $ 金额误放。
+    #   只加机场代码 "lax"（洛杉矶国际机场代码，机场代码热搜不是选品信号）；
+    #   gate 里的 $+数字保留，真实价格热搜不受影响。---
+    r"|lax"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
