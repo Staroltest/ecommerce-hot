@@ -1215,6 +1215,16 @@ GTRENDS_DENY = re.compile(
     #   $ 金额误放。军工订单新闻不是选品信号。只加词 "radar"；gate 里的
     #   $+数字保留，真实价格热搜不受影响。---
     r"|radar"
+    # --- 2026-11-30 补：第 64 次漏网（本轮 "marshawn lynch"，首条新闻是
+    #   Yardbarker "In 2012, Marshawn Lynch paid $3.6 million for a Richmond,
+    #   California waterfront home…"，NFL 球星买房的体育/房产新闻，新闻标题里
+    #   的 "$3.6 million" 被 $+数字规则当成商品价格信号，既救回了人名规则、
+    #   又通过了 gate，冲进热点第 3 位。同 #30（失业救济金 "$2.1 million"）、
+    #   #56/57（彩票、银行）、#61（机场酒吧 "$120.25"）、#63（萨博雷达
+    #   "$492 million"）一样是新闻标题里的 $ 金额误放。体育明星房产新闻不是
+    #   选品信号。只加人名 "marshawn lynch"；gate 里的 $+数字保留，真实价格
+    #   热搜不受影响。---
+    r"|marshawn\s+lynch"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
