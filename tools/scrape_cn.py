@@ -1195,6 +1195,17 @@ GTRENDS_DENY = re.compile(
     #   只加机场代码 "lax"（洛杉矶国际机场代码，机场代码热搜不是选品信号）；
     #   gate 里的 $+数字保留，真实价格热搜不受影响。---
     r"|lax"
+    # --- 2026-11-29 补：第 62 次漏网（本轮 "trader joe's new mini tote
+    #   colors"，首条新闻是 Delish "Trader Joe’s Just Confirmed New $2.99
+    #   Mini Totes—But Shoppers Are Divided On The Colors"，Trader Joe's
+    #   迷你托特包新色确认文，新闻标题里的 "$2.99" 被 $+数字规则当成商品
+    #   价格信号放行，冲进热点第 5 位。同 #30（失业救济金 "$2.1
+    #   million"）、#31（VPN "$2.99 a month"）、#56/57（彩票 "$673
+    #   Million"、银行 "$6 billion"）、#61（机场酒吧 "$120.25"）一样是
+    #   新闻标题里的 $ 金额误放。Trader Joe's 是美国连锁超市，其自有品牌
+    #   独家商品（迷你托特包）跨境卖家无法进货、不是选品信号。只加店名
+    #   "trader joe"；gate 里的 $+数字保留，真实价格热搜不受影响。---
+    r"|trader\s+joe"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
