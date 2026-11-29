@@ -1206,6 +1206,15 @@ GTRENDS_DENY = re.compile(
     #   独家商品（迷你托特包）跨境卖家无法进货、不是选品信号。只加店名
     #   "trader joe"；gate 里的 $+数字保留，真实价格热搜不受影响。---
     r"|trader\s+joe"
+    # --- 2026-11-29 补：第 63 次漏网（本轮 "radar"，首条新闻是 Reuters
+    #   "Sweden's Saab lands $492 million radar order for Ukraine"，瑞典萨博
+    #   获乌克兰 4.92 亿美元雷达订单的军工新闻，新闻标题里的 "$492 million"
+    #   被 $+数字规则当成商品价格信号，既救回了单字标题规则、又通过了 gate。
+    #   同 #30（失业救济金 "$2.1 million"）、#56/57（彩票 "$673 Million"、
+    #   银行 "$6 billion"）、#61（机场酒吧 "$120.25"）一样是新闻标题里的
+    #   $ 金额误放。军工订单新闻不是选品信号。只加词 "radar"；gate 里的
+    #   $+数字保留，真实价格热搜不受影响。---
+    r"|radar"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 

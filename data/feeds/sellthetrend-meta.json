@@ -74,9 +74,7 @@
   "rank": 1,
   "niche": "Baby & Parenting Essentials",
   "niches": [
-   "Baby & Parenting Essentials",
-   "Smart Home Electronics & Tech Gadgets",
-   "Hobby & Creative Kits"
+   "Baby & Parenting Essentials"
   ],
   "margin": "64.72%",
   "competition": "low"
@@ -89,58 +87,6 @@
    "Beauty & Personal Care"
   ],
   "margin": "74.39%",
-  "competition": "low"
- },
- "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=LsSAboSxNeAcC8Z4kkdfwiTacx1RWyjz&location=handpicked": {
-  "kind": "weekly",
-  "rank": 1,
-  "niche": "Cooking & Kitchen Gadgets",
-  "niches": [
-   "Cooking & Kitchen Gadgets"
-  ],
-  "margin": "66.81%",
-  "competition": "low"
- },
- "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=HP5F7PLtTEsrWEQUfTLUPkk8Fs6SWPQQ&location=handpicked": {
-  "kind": "weekly",
-  "rank": 1,
-  "niche": "Eco-Friendly Essentials",
-  "niches": [
-   "Eco-Friendly Essentials",
-   "Health, Wellness & Recovery"
-  ],
-  "margin": "78.07%",
-  "competition": "low"
- },
- "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=pGStqNMu4mQrTgriUGdit9swaB5f5UZ0&location=handpicked": {
-  "kind": "weekly",
-  "rank": 1,
-  "niche": "Sustainable Fashion & Apparel",
-  "niches": [
-   "Sustainable Fashion & Apparel",
-   "Seasonal"
-  ],
-  "margin": "71.5%",
-  "competition": "low"
- },
- "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=JDX0ro60STJUHTN58AtAzZ4aZYDoPUgk&location=handpicked": {
-  "kind": "weekly",
-  "rank": 1,
-  "niche": "Fitness & Exercise",
-  "niches": [
-   "Fitness & Exercise"
-  ],
-  "margin": "71.93%",
-  "competition": "low"
- },
- "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=spdlcOUuBbQsAnKdhjGqN4lCIQIlpcWe&location=handpicked": {
-  "kind": "weekly",
-  "rank": 1,
-  "niche": "Garden & Patio Essentials",
-  "niches": [
-   "Garden & Patio Essentials"
-  ],
-  "margin": "70.75%",
   "competition": "low"
  },
  "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=vajvMiKOIEJh82iDoqYn0BgTRCImsJhS&location=handpicked": {
@@ -214,6 +160,16 @@
    "Phone Accessories"
   ],
   "margin": "62.27%",
+  "competition": "low"
+ },
+ "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=pGStqNMu4mQrTgriUGdit9swaB5f5UZ0&location=handpicked": {
+  "kind": "weekly",
+  "rank": 1,
+  "niche": "Seasonal",
+  "niches": [
+   "Seasonal"
+  ],
+  "margin": "67.33%",
   "competition": "low"
  }
 }
