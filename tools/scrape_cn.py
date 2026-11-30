@@ -1254,6 +1254,15 @@ GTRENDS_DENY = re.compile(
     #   加密金融新闻不是选品信号。只加专名 "world liberty" 及代币名 wlfi/usd1；
     #   gate 里的 $+数字保留，真实价格热搜不受影响。---
     r"|world\s+liberty|wlfi|usd1"
+    # --- 2026-11-30 补：第 69 次漏网（本轮 "lindblad expeditions"，首条新闻是
+    #   WSJ "Condé Nast owner near $2.7 billion deal for cruise operator
+    #   Lindblad"，康泰纳仕母公司 27 亿美元收购邮轮运营商 Lindblad 的并购新闻，
+    #   新闻标题里的 "$2.7 billion" 被 $+数字规则当成商品价格信号放行。同
+    #   #30（失业救济金 "$2.1 million"）、#63（萨博雷达 "$492 million"）、
+    #   #68（World Liberty "$105 million"）一样是新闻标题里的 $ 金额误放。
+    #   邮轮运营商并购新闻不是选品信号。只加专名 "lindblad"；gate 里的
+    #   $+数字保留，真实价格热搜不受影响。---
+    r"|lindblad"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
