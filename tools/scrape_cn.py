@@ -1297,6 +1297,14 @@ GTRENDS_DENY = re.compile(
     #   学区教育科技新闻不是选品信号。只加 "lausd"；gate 里的
     #   product/products 保留，真实商品热搜不受影响。---
     r"|lausd"
+    # --- 2026-12-01 补：第 74 次漏网（本轮 "bloom energy"，首条新闻是
+    #   Barron's "Bloom Energy Stock Is on Sale After Its Plunge. Wall
+    #   Street Is Ready to Pounce"，燃料电池公司 Bloom Energy 的股价估值
+    #   新闻，新闻标题里的 "on Sale"（股票便宜了）被 gate 的 sale 规则
+    #   当成商品打折信号放行。同 #70（pltr，sales multiple）一样是金融
+    #   术语借用了商业词。股票估值新闻不是选品信号。只加公司名
+    #   "bloom energy"；gate 里的 sale 保留，真实商品打折热搜不受影响。---
+    r"|bloom\s+energy"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
