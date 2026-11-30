@@ -1281,6 +1281,22 @@ GTRENDS_DENY = re.compile(
     #   "tax break / tax deduction" 固定搭配）。只加 "tax break" 及
     #   "tax deduction"；gate 里的 $+数字保留，真实价格热搜不受影响。---
     r"|tax\s+break|tax\s+deduction"
+    # --- 2026-12-01 补：第 72 次漏网（本轮 "ftc"，首条新闻是 Fortune
+    #   "Amazon is cutting checks to millions of customers as part of a
+    #   $2.5 billion FTC settlement. Here's who qualifies and how to get
+    #   paid"，亚马逊 FTC 和解向消费者赔付新闻，新闻标题里的 "$2.5 billion"
+    #   被 $+数字规则当成商品价格信号放行。同 #30、#63、#68、#69、#71
+    #   一样是新闻标题里的 $ 金额误放。消费者赔付新闻不是选品信号。
+    #   只加 "ftc"；gate 里的 $+数字保留，真实价格热搜不受影响。---
+    r"|ftc"
+    # --- 2026-12-01 补：第 73 次漏网（本轮 "lausd"，首条新闻是 AP
+    #   "Los Angeles schools block Google's AI features, consider dropping
+    #   tech giant's products"，洛杉矶学区停用谷歌 AI 功能新闻，新闻标题
+    #   里的 "products"（科技巨头产品）被当成商品信号，既救回了单字标题
+    #   规则、又通过了 gate。同 #70（pltr）一样是新闻借用了商业词。
+    #   学区教育科技新闻不是选品信号。只加 "lausd"；gate 里的
+    #   product/products 保留，真实商品热搜不受影响。---
+    r"|lausd"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
