@@ -219,74 +219,74 @@
   "commission": "Not listed",
   "category": "Computers & Office Equipment · Launched 7 Nov"
  },
- "https://tokconnect.com/trends/products/?topic=tech-products-to-buy-1": {
+ "https://tokconnect.com/trends/products/?topic=chair-products-and-chair-models-1": {
   "kind": "search",
   "rank": 1,
-  "searches7d": "478.7K",
-  "trend": "▲ 6%",
-  "videos": "805"
+  "searches7d": "3.1M",
+  "trend": "flat",
+  "videos": "773"
  },
- "https://tokconnect.com/trends/products/?topic=dm-best-products-2": {
+ "https://tokconnect.com/trends/products/?topic=skincare-ingredients-for-acne-prone-skin-2": {
   "kind": "search",
   "rank": 2,
+  "searches7d": "1.9M",
+  "trend": "▲ 53%",
+  "videos": "378"
+ },
+ "https://tokconnect.com/trends/products/?topic=viral-skincare-before-and-after-3": {
+  "kind": "search",
+  "rank": 3,
+  "searches7d": "1.7M",
+  "trend": "▼ -11%",
+  "videos": "928"
+ },
+ "https://tokconnect.com/trends/products/?topic=men-christmas-gift-ideas-4": {
+  "kind": "search",
+  "rank": 4,
+  "searches7d": "1.4M",
+  "trend": "▲ 21%",
+  "videos": "1.1K"
+ },
+ "https://tokconnect.com/trends/products/?topic=surprise-gift-ideas-5": {
+  "kind": "search",
+  "rank": 5,
+  "searches7d": "876.7K",
+  "trend": "▲ 463%",
+  "videos": "4.6K"
+ },
+ "https://tokconnect.com/trends/products/?topic=skin-flooding-skincare-routine-products-6": {
+  "kind": "search",
+  "rank": 6,
+  "searches7d": "861.5K",
+  "trend": "▼ -2%",
+  "videos": "793"
+ },
+ "https://tokconnect.com/trends/products/?topic=rich-moisturizing-skincare-products-7": {
+  "kind": "search",
+  "rank": 7,
+  "searches7d": "692.9K",
+  "trend": "▲ 60%",
+  "videos": "543"
+ },
+ "https://tokconnect.com/trends/products/?topic=phone-cooling-accessories-and-solutions-8": {
+  "kind": "search",
+  "rank": 8,
+  "searches7d": "688.6K",
+  "trend": "flat",
+  "videos": "594"
+ },
+ "https://tokconnect.com/trends/products/?topic=tech-products-to-buy-9": {
+  "kind": "search",
+  "rank": 9,
+  "searches7d": "478.7K",
+  "trend": "▲ 6%",
+  "videos": "816"
+ },
+ "https://tokconnect.com/trends/products/?topic=dm-best-products-10": {
+  "kind": "search",
+  "rank": 10,
   "searches7d": "465.4K",
   "trend": "▲ 3%",
   "videos": "1.2K"
- },
- "https://tokconnect.com/trends/products/?topic=disney-amazon-must-haves-3": {
-  "kind": "search",
-  "rank": 3,
-  "searches7d": "295.8K",
-  "trend": "▲ 20%",
-  "videos": "413"
- },
- "https://tokconnect.com/trends/products/?topic=best-self-care-products-4": {
-  "kind": "search",
-  "rank": 4,
-  "searches7d": "292.3K",
-  "trend": "▲ >1,000%",
-  "videos": "1.4K"
- },
- "https://tokconnect.com/trends/products/?topic=must-have-cleaning-products-5": {
-  "kind": "search",
-  "rank": 5,
-  "searches7d": "280.6K",
-  "trend": "▲ 33%",
-  "videos": "1.1K"
- },
- "https://tokconnect.com/trends/products/?topic=best-smelling-cleaning-products-6": {
-  "kind": "search",
-  "rank": 6,
-  "searches7d": "275.7K",
-  "trend": "▲ 5%",
-  "videos": "1.3K"
- },
- "https://tokconnect.com/trends/products/?topic=new-rico-gadget-7": {
-  "kind": "search",
-  "rank": 7,
-  "searches7d": "265.5K",
-  "trend": "▲ 169%",
-  "videos": "353"
- },
- "https://tokconnect.com/trends/products/?topic=best-iphone-accessories-8": {
-  "kind": "search",
-  "rank": 8,
-  "searches7d": "264.4K",
-  "trend": "▲ 104%",
-  "videos": "1.1K"
- },
- "https://tokconnect.com/trends/products/?topic=accessories-must-haves-9": {
-  "kind": "search",
-  "rank": 9,
-  "searches7d": "259.8K",
-  "trend": "▲ >1,000%",
-  "videos": "2.8K"
- },
- "https://tokconnect.com/trends/products/?topic=new-kitchen-essentials-10": {
-  "kind": "search",
-  "rank": 10,
-  "searches7d": "255.2K",
-  "trend": "▲ 640%",
-  "videos": "2.4K"
  }
 }
