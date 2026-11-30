@@ -1263,6 +1263,15 @@ GTRENDS_DENY = re.compile(
     #   邮轮运营商并购新闻不是选品信号。只加专名 "lindblad"；gate 里的
     #   $+数字保留，真实价格热搜不受影响。---
     r"|lindblad"
+    # --- 2026-11-30 补：第 70 次漏网（本轮 "pltr"，首条新闻是 Fool
+    #   "Palantir's sales multiple has nearly halved this year, revenue
+    #   not the stock did the work"，Palantir 股票估值新闻，新闻标题里的
+    #   "sales multiple"（销售倍数，估值指标）被 sale/sales 规则当成商品
+    #   销售信号，既救回了单字标题规则、又通过了 gate。同 $+金额误放
+    #   一样是金融术语借用了商业词。股票代码/估值新闻不是选品信号。
+    #   只加股票代码 "pltr" 及公司名 "palantir"；gate 里的 sale/sales
+    #   保留，真实商品销售热搜不受影响。---
+    r"|pltr|palantir"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
