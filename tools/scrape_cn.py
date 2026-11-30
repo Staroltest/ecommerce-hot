@@ -1232,6 +1232,13 @@ GTRENDS_DENY = re.compile(
     #   被 $+数字规则当成商品价格信号。投资大佬持仓新闻不是选品信号。只加
     #   人名 "bill ackman"；gate 里的 $+数字保留，真实价格热搜不受影响。---
     r"|bill\s+ackman"
+    # --- 2026-11-30 补：第 66 次漏网（本轮 "kourtney kardashian"，首条新闻是
+    #   People "Travis Barker says son Rocky loves matching to wear matching
+    #   shoes with him"，卡戴珊家族亲子穿搭新闻，新闻标题里的 "shoes"（品类词）
+    #   既救回了人名规则、又通过了 gate。名人家族生活方式新闻不是选品信号。
+    #   只加姓氏 "kardashian"，覆盖 Kourtney/Kim/Khloé 等全家同类热搜；gate
+    #   里的 $+数字保留，真实价格热搜不受影响。---
+    r"|kardashian"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
