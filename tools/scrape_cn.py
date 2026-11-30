@@ -1272,6 +1272,15 @@ GTRENDS_DENY = re.compile(
     #   只加股票代码 "pltr" 及公司名 "palantir"；gate 里的 sale/sales
     #   保留，真实商品销售热搜不受影响。---
     r"|pltr|palantir"
+    # --- 2026-12-01 补：第 71 次漏网（本轮 "tax break"，首条新闻是
+    #   FastCompany "A new $2,000 tax deduction is available to millions
+    #   of Americans, most have no idea it exists"，美国个人所得税减免新闻，
+    #   新闻标题里的 "$2,000" 被 $+数字规则当成商品价格信号放行。同 #30、
+    #   #63、#68、#69 一样是新闻标题里的 $ 金额误放。美国个税减免不是
+    #   选品信号（与跨境卖家相关的关税/增值税政策不受影响，那类标题不含
+    #   "tax break / tax deduction" 固定搭配）。只加 "tax break" 及
+    #   "tax deduction"；gate 里的 $+数字保留，真实价格热搜不受影响。---
+    r"|tax\s+break|tax\s+deduction"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
