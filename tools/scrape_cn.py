@@ -1239,6 +1239,12 @@ GTRENDS_DENY = re.compile(
     #   只加姓氏 "kardashian"，覆盖 Kourtney/Kim/Khloé 等全家同类热搜；gate
     #   里的 $+数字保留，真实价格热搜不受影响。---
     r"|kardashian"
+    # --- 2026-11-30 补：第 67 次漏网（本轮 "savannah chrisley"，首条新闻是
+    #   Yahoo "pregnant savannah chrisley spotted husband"，克里斯利家族
+    #   真人秀明星怀孕八卦新闻，不是选品信号。只加姓氏 "chrisley"，覆盖
+    #   Savannah/Todd 等全家同类热搜；gate 里的 $+数字保留，真实价格热搜
+    #   不受影响。---
+    r"|chrisley"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
