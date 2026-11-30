@@ -1305,6 +1305,25 @@ GTRENDS_DENY = re.compile(
     #   术语借用了商业词。股票估值新闻不是选品信号。只加公司名
     #   "bloom energy"；gate 里的 sale 保留，真实商品打折热搜不受影响。---
     r"|bloom\s+energy"
+    # --- 2026-12-01 补：第 75 次漏网（本轮 "riley thompson"，首条新闻是
+    #   Star News Korea "[Breaking News] Riley to leave NC for New York
+    #   Mets! Agrees to two-year, $7 million multi-year deal"，棒球投手
+    #   Riley Thompson 加盟纽约大都会，合同金额 "$7 million" 被 $+数字规则
+    #   当成商品价格信号放行；球队名 Mets 不在球队昵称表里，deny 词无命中，
+    #   冲进热点。同 #20/21（warren buffett 捐款 $5.5 billion）、#22
+    #   （stefanik 豪宅 $900K）、#33（bill hader 票房 $70 million）一样是
+    #   新闻标题里的 $ 金额误放。球员签约新闻不是选品信号。只加人名
+    #   "riley thompson"；gate 里的 $+数字保留，真实价格热搜不受影响。---
+    r"|riley\s+thompson"
+    # --- 2026-12-01 补：第 76 次漏网（本轮 "airline"，首条新闻是 Fox News
+    #   "Budget airline unleashes $399 'all-you-can-fly' pass…"，廉价航空
+    #   $399 无限飞套票新闻，票价 "$399" 被 $+数字规则当成商品价格信号
+    #   放行，冲进热点。同 #30、#63、#68、#69、#71、#72 一样是新闻标题里
+    #   的 $ 金额误放。机票套票是旅游出行新闻，不是选品信号。只加
+    #   "airline"；gate 里的 $+数字保留，真实价格热搜不受影响。代价：
+    #   airline-approved 行李箱等含 airline 的商品热搜也会被拦，接受这点
+    #   损失，行李箱信号仍可经其余 36 个源进来。---
+    r"|airline"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
