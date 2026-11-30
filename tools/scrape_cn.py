@@ -1245,6 +1245,15 @@ GTRENDS_DENY = re.compile(
     #   Savannah/Todd 等全家同类热搜；gate 里的 $+数字保留，真实价格热搜
     #   不受影响。---
     r"|chrisley"
+    # --- 2026-11-30 补：第 68 次漏网（本轮 "world liberty financial crypto pool dry"，
+    #   首条新闻是 CNBC "Trump family-backed World Liberty had a $105 million
+    #   crypto pool that now leaves lenders with almost nothing"，特朗普家族加密
+    #   借贷池枯竭新闻，新闻标题里的 "$105 million" 被 $+数字规则当成商品价格
+    #   信号，既救回了人名规则、又通过了 gate。同 #30（失业救济金 "$2.1
+    #   million"）、#63（萨博雷达 "$492 million"）一样是新闻标题里的 $ 金额误放。
+    #   加密金融新闻不是选品信号。只加专名 "world liberty" 及代币名 wlfi/usd1；
+    #   gate 里的 $+数字保留，真实价格热搜不受影响。---
+    r"|world\s+liberty|wlfi|usd1"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
