@@ -1225,6 +1225,13 @@ GTRENDS_DENY = re.compile(
     #   选品信号。只加人名 "marshawn lynch"；gate 里的 $+数字保留，真实价格
     #   热搜不受影响。---
     r"|marshawn\s+lynch"
+    # --- 2026-11-30 补：第 65 次漏网（本轮 "bill ackman"，首条新闻是
+    #   Motley Fool "billionaire investor Bill Ackman has invested 32% of
+    #   Pershing Square's USD20.5 billion stock portfolio in just 3 AI
+    #   stocks"，亿万富翁投资者持仓新闻，新闻标题/链接里的 "$20.5 billion"
+    #   被 $+数字规则当成商品价格信号。投资大佬持仓新闻不是选品信号。只加
+    #   人名 "bill ackman"；gate 里的 $+数字保留，真实价格热搜不受影响。---
+    r"|bill\s+ackman"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
