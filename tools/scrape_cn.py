@@ -1346,6 +1346,13 @@ GTRENDS_DENY = re.compile(
     #   遗产继承新闻不是选品信号。只加 "inheritance"；gate 里的
     #   shopping 保留，真实购物热搜不受影响。---
     r"|inheritance"
+    # --- 2026-12-02 补：第 81 次漏网（本轮 "pamela anderson"，首条新闻是
+    #   WWD "pamela anderson vivienne westwood dress fashion awards"，
+    #   标题里的 "fashion" 被 gate 的 fashion 规则当成商品信号放行，
+    #   人名规则被救回，冲进热点第 5 名。明星红毯时尚新闻不是选品信号。
+    #   只加 "pamela anderson"；gate 里的 fashion 保留，真实时尚商品
+    #   热搜不受影响。---
+    r"|pamela\s+anderson"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
