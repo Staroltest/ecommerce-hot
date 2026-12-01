@@ -219,74 +219,74 @@
   "commission": "Not listed",
   "category": "Computers & Office Equipment · Launched 7 Nov"
  },
- "https://tokconnect.com/trends/products/?topic=chair-products-and-chair-models-1": {
+ "https://tokconnect.com/trends/products/?topic=home-cabinets-and-storage-furniture-1": {
   "kind": "search",
   "rank": 1,
-  "searches7d": "3.1M",
-  "trend": "flat",
-  "videos": "773"
+  "searches7d": "4.9M",
+  "trend": "▼ -26%",
+  "videos": "712"
  },
- "https://tokconnect.com/trends/products/?topic=skincare-ingredients-for-acne-prone-skin-2": {
+ "https://tokconnect.com/trends/products/?topic=chair-products-and-chair-models-2": {
   "kind": "search",
   "rank": 2,
-  "searches7d": "1.9M",
-  "trend": "▲ 53%",
-  "videos": "378"
+  "searches7d": "3.0M",
+  "trend": "▼ -7%",
+  "videos": "770"
  },
- "https://tokconnect.com/trends/products/?topic=viral-skincare-before-and-after-3": {
+ "https://tokconnect.com/trends/products/?topic=best-budget-home-finds-this-week-3": {
   "kind": "search",
   "rank": 3,
-  "searches7d": "1.7M",
-  "trend": "▼ -11%",
-  "videos": "928"
+  "searches7d": "2.0M",
+  "trend": "▼ -10%",
+  "videos": "421"
  },
- "https://tokconnect.com/trends/products/?topic=men-christmas-gift-ideas-4": {
+ "https://tokconnect.com/trends/products/?topic=christmas-gift-and-stocking-ideas-4": {
   "kind": "search",
   "rank": 4,
-  "searches7d": "1.4M",
-  "trend": "▲ 21%",
-  "videos": "1.1K"
+  "searches7d": "897.7K",
+  "trend": "▲ 66%",
+  "videos": "577"
  },
- "https://tokconnect.com/trends/products/?topic=surprise-gift-ideas-5": {
+ "https://tokconnect.com/trends/products/?topic=gadgets-on-sale-this-week-5": {
   "kind": "search",
   "rank": 5,
-  "searches7d": "876.7K",
-  "trend": "▲ 463%",
-  "videos": "4.6K"
+  "searches7d": "661.3K",
+  "trend": "▲ 24%",
+  "videos": "431"
  },
- "https://tokconnect.com/trends/products/?topic=skin-flooding-skincare-routine-products-6": {
+ "https://tokconnect.com/trends/products/?topic=viral-skincare-product-worth-trying-6": {
   "kind": "search",
   "rank": 6,
-  "searches7d": "861.5K",
-  "trend": "▼ -2%",
-  "videos": "793"
+  "searches7d": "597.4K",
+  "trend": "▲ 76%",
+  "videos": "360"
  },
- "https://tokconnect.com/trends/products/?topic=rich-moisturizing-skincare-products-7": {
+ "https://tokconnect.com/trends/products/?topic=tech-products-to-buy-7": {
   "kind": "search",
   "rank": 7,
-  "searches7d": "692.9K",
-  "trend": "▲ 60%",
-  "videos": "543"
- },
- "https://tokconnect.com/trends/products/?topic=phone-cooling-accessories-and-solutions-8": {
-  "kind": "search",
-  "rank": 8,
-  "searches7d": "688.6K",
-  "trend": "flat",
-  "videos": "594"
- },
- "https://tokconnect.com/trends/products/?topic=tech-products-to-buy-9": {
-  "kind": "search",
-  "rank": 9,
   "searches7d": "478.7K",
   "trend": "▲ 6%",
   "videos": "816"
  },
- "https://tokconnect.com/trends/products/?topic=dm-best-products-10": {
+ "https://tokconnect.com/trends/products/?topic=dm-best-products-8": {
   "kind": "search",
-  "rank": 10,
+  "rank": 8,
   "searches7d": "465.4K",
   "trend": "▲ 3%",
   "videos": "1.2K"
+ },
+ "https://tokconnect.com/trends/products/?topic=sasuke-stickers-and-phone-accessories-9": {
+  "kind": "search",
+  "rank": 9,
+  "searches7d": "398.7K",
+  "trend": "▲ 53%",
+  "videos": "160"
+ },
+ "https://tokconnect.com/trends/products/?topic=disney-amazon-must-haves-10": {
+  "kind": "search",
+  "rank": 10,
+  "searches7d": "295.8K",
+  "trend": "▲ 20%",
+  "videos": "413"
  }
 }
