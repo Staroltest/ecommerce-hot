@@ -1324,6 +1324,13 @@ GTRENDS_DENY = re.compile(
     #   airline-approved 行李箱等含 airline 的商品热搜也会被拦，接受这点
     #   损失，行李箱信号仍可经其余 36 个源进来。---
     r"|airline"
+    # --- 2026-12-01 补：第 77 次漏网（本轮 "qatar airways"，首条新闻是
+    #   Deep Arrival "Qatar Airways Black Friday Sale…"，卡塔尔航空黑五
+    #   机票促销新闻，标题里的 "Sale" 被 gate 的 sale 规则当成商品打折
+    #   信号放行，冲进热点。同 #76（airline $399 无限飞套票）一样是航空
+    #   出行新闻，不是选品信号。只加 "qatar airways"；gate 里的 sale 保
+    #   留，真实商品打折热搜不受影响。---
+    r"|qatar\s+airways"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
