@@ -1353,6 +1353,18 @@ GTRENDS_DENY = re.compile(
     #   只加 "pamela anderson"；gate 里的 fashion 保留，真实时尚商品
     #   热搜不受影响。---
     r"|pamela\s+anderson"
+    # --- 2026-12-02 补：第 82 次漏网（本轮 "surcharge"，首条新闻是
+    #   The Sun "walmart kroger surcharge shopping ems services west
+    #   virginia"，标题里的 "shopping" 被 gate 的 shopping 规则当成
+    #   商品信号放行，冲进热点第 18 名。超市附加费新闻不是选品信号。
+    #   只加 "surcharge"；gate 里的 shopping 保留，真实购物热搜不受影响。---
+    r"|surcharge"
+    # --- 2026-12-02 补：第 83 次漏网（本轮 "elon musk net worth"，首条
+    #   新闻是 Economic Times "top of the money pile… elon musk still
+    #   dwarfs everyone"，身家/富豪榜新闻不是选品信号，冲进热点第 19 名。
+    #   只加 "elon musk"；代价：含该人名的商品热搜也会被拦，接受这点；
+    #   gate 里的 $+数字保留，真实价格热搜不受影响。---
+    r"|elon\s+musk"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
