@@ -1419,6 +1419,15 @@ def gtrends_verdict(title, news_title="", news_source=""):
     #   产品新闻）也不连累。）
     if title.strip().lower() in ("sun", "sunny"):
         return "deny-weather-word"
+    # 2026-12-01 补：第 78 次漏网（本轮 "videos"，首条新闻是 ABC7
+    #   "viral video shows ice agents dragging man…"，ICE 执法新闻，
+    #   新闻标题里的 "viral"（病毒式传播视频）被当成商品信号，既救回
+    #   了单字标题规则、又通过了 gate。通用词 video/videos 本身不是选品
+    #   信号。只拦标题本身就是 video/videos 的情况（仿 sun 单字规则），
+    #   新闻标题里提 video（如产品测评视频）不连累；gate 里的 viral 保
+    #   留，真实病毒式传播商品热搜不受影响。---
+    if title.strip().lower() in ("video", "videos"):
+        return "deny-generic-word"
     # 2026-11-16 补：股票代码类热搜（第 8 次漏网："walmart stock"，Yahoo Finance
     #   沃尔玛 Q3 财报新闻，靠 gate 里的裸词 walmart 放行；第 7 次是
     #   "greg abel berkshire hathaway stock sales"，只拦了 stock sales。
