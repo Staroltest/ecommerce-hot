@@ -1331,6 +1331,15 @@ GTRENDS_DENY = re.compile(
     #   出行新闻，不是选品信号。只加 "qatar airways"；gate 里的 sale 保
     #   留，真实商品打折热搜不受影响。---
     r"|qatar\s+airways"
+    # --- 2026-12-01 补：第 79 次漏网（本轮 "united states immigration
+    #   and customs enforcement"，首条新闻是 ABC7 "ICE agents drag man
+    #   from Lamont, California grocery store in viral video"，ICE 执法
+    #   新闻，新闻标题里的 "grocery store"（杂货店是事发地点）被 gate
+    #   的 store 规则当成零售店信号放行。注意这是第 78 次漏网同一条
+    #   新闻：上轮热搜词是 "videos"，只拦了 video/videos 单字标题，
+    #   本轮换了热搜词又漏进来。移民执法新闻不是选品信号。只加
+    #   "immigration"；gate 里的 store 保留，真实零售店热搜不受影响。---
+    r"|immigration"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
