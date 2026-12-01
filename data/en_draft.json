@@ -13077,16 +13077,22 @@
     "en_title": "WeChat Mini Shop's Double 12 Sale Officially Starts December 4",
     "en_oneliner": "WeChat Mini Shop's Double 12 shopping festival kicks off on December 4."
   },
-  "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WWEc3RG4xWVVfZ1RrT0dXZHdBcDdFZlpzOW82N0d3NE1DRGZ?oc=5": {
-    "en_title": "Stock Watch: Logistics, Semiconductors, AI Agents, EVs and Cross-Border E-Commerce Themes",
-    "en_oneliner": "A market roundup of logistics, semiconductor, AI agent, EV and cross-border e-commerce stock themes."
-  },
-  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wMTVSeTE2NmxCUUtGc05CbHUwUml6cFNRR2ZaOURuM2J6UFF?oc=5": {
-    "en_title": "Former Tencent Maps VP Raises Tens of Millions to Rebuild Mapping with AI for Chinese Companies Going Global",
-    "en_oneliner": "A former Tencent Maps vice president raises tens of millions of dollars for YunTu ZhiXing, using AI to rebuild mapping infrastructure for Chinese companies expanding overseas."
-  },
   "https://www.sellersprite.com/cn/blog/seller-sprite-usage-options-guide": {
     "en_title": "SellerSprite MCP vs Web vs Plugin vs API: What's the Difference and How Should Amazon Sellers Choose?",
     "en_oneliner": "A comparison of SellerSprite's MCP, web version, plugin and API to help Amazon sellers pick the right option."
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WWEc3RG4xWVVfZ1RrT0dXZHdBcDdFZlpzOW82N0d3NE1DRGZuVWFhbkE3ZGVQQXBadDF5TmlTeDJTZVV0Wjg5T2JQMUFMck5MWEtZd1NNOXo2dkJhcHVpZ3hEMG5rUWwtV1lz?oc=5": {
+    "en_title": "Stock Watch: Logistics, Semiconductors, AI Agents, EVs and Cross-Border E-Commerce Themes",
+    "en_oneliner": "A market roundup of logistics, semiconductor, AI agent, EV and cross-border e-commerce stock themes."
+  },
+  "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wMTVSeTE2NmxCUUtGc05CbHUwUml6cFNRR2ZaOURuM2J6UFFyeTNRYjIydHVWWFpHZWtwVl9OY05FaU5HaE5EaHAwWFJuajhX?oc=5": {
+    "en_title": "Former Tencent Maps VP Raises Tens of Millions to Rebuild Mapping with AI for Chinese Companies Going Global",
+    "en_oneliner": "A former Tencent Maps vice president raises tens of millions of dollars for YunTu ZhiXing, using AI to rebuild mapping infrastructure for Chinese companies expanding overseas."
+  },
+  "https://www.ecomcrew.com/shein-lost-28-of-europe-sales-after-eu-parcel-fee": {
+    "en_oneliner": "SHEIN's Europe revenue fell 27.6% year over year to €2.98 billion in Q3 2026, the first full quarter since the EU parcel fee took effect."
+  },
+  "https://www.ecomcrew.com/ai-shopping-orders-are-now-a-new-risk-for-paypal-sellers": {
+    "en_oneliner": "PayPal has removed Seller Protection from a new type of AI-driven payment, adding 'PayPal Checkout – Agentic Virtual Card' transactions to the exclusions in its November 10 policy notice."
   }
 }
