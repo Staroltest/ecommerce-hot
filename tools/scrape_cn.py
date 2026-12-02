@@ -1379,6 +1379,13 @@ GTRENDS_DENY = re.compile(
     #   复数 "airlines"。航空出行/航司投资新闻不是选品信号。只加
     #   "singapore airlines"；gate 里的 $+数字保留，真实价格热搜不受影响。---
     r"|singapore\s+airlines"
+    # --- 2026-12-02 补：第 86 次漏网（本轮 "average monthly social security
+    #   benefit"，首条新闻是 Cronista "Confirmed Payments: Retirees Could
+    #   Receive Up to $5,358 a Month in 2027 If They Meet This Requirement"，
+    #   美国社保退休金发放新闻，标题里的 "$5,358" 被 gate 的 $+数字规则当成
+    #   商品价格信号放行，本轮在入库前拦住。美国社保/退休金新闻不是选品信号。
+    #   只加 "social security"；gate 里的 $+数字保留，真实价格热搜不受影响。---
+    r"|social\s+security"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
