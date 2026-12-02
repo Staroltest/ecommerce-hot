@@ -1365,6 +1365,13 @@ GTRENDS_DENY = re.compile(
     #   只加 "elon musk"；代价：含该人名的商品热搜也会被拦，接受这点；
     #   gate 里的 $+数字保留，真实价格热搜不受影响。---
     r"|elon\s+musk"
+    # --- 2026-12-02 补：第 84 次漏网（本轮 "claire foy"，首条新闻是
+    #   Red Carpet Fashion Awards "gemma chan gives ladylike dressing
+    #   an edge at the gotham film awards"，标题里的 "fashion" 被 gate
+    #   的 fashion 规则当成商品信号放行。明星红毯时尚新闻不是选品信号。
+    #   只加 "claire foy"；gate 里的 fashion 保留，真实时尚商品
+    #   热搜不受影响。---
+    r"|claire\s+foy"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
