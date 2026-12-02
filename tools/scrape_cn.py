@@ -1372,6 +1372,13 @@ GTRENDS_DENY = re.compile(
     #   只加 "claire foy"；gate 里的 fashion 保留，真实时尚商品
     #   热搜不受影响。---
     r"|claire\s+foy"
+    # --- 2026-12-02 补：第 85 次漏网（本轮 "singapore airlines"，首条新闻是
+    #   WSJ "Singapore Airlines to Invest Up to $940.7M in Struggling Air
+    #   India"，航司投资印度航空的新闻，标题里的 "$940.7M" 被 gate 的 $+数字
+    #   规则当成商品价格信号放行。注意 #76 只加了 "airline"（\b 词界），拦不住
+    #   复数 "airlines"。航空出行/航司投资新闻不是选品信号。只加
+    #   "singapore airlines"；gate 里的 $+数字保留，真实价格热搜不受影响。---
+    r"|singapore\s+airlines"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
