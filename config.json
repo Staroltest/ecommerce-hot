@@ -183,7 +183,7 @@
   "base": 50,
   "daily_hours": 24,
   "daily_top": 10,
-  "decay_base": 0.85,
+  "decay_base": 0.88,
   "dev_keyword_bonus": 5,
   "dev_keyword_cap": 25,
   "dev_keywords": [
@@ -377,7 +377,10 @@
    "广告收入",
    "气温",
    "天气",
-   "℃"
+   "℃",
+   "团体标准",
+   "飞行检查",
+   "觅蜂"
   ],
   "recency": [
    {

@@ -81,7 +81,7 @@
   {
    "id": "cedcommerce",
    "name": "CedCommerce 博客",
-   "tier": "T2",
+   "tier": "T3",
    "url": "https://cedcommerce.com/blog/feed/",
    "category_hint": "platform"
   },
@@ -221,7 +221,7 @@
   {
    "id": "sellthetrend",
    "name": "Sell The Trend 爆款榜",
-   "tier": "T2",
+   "tier": "T1",
    "url": "local:data/feeds/sellthetrend.xml",
    "category_hint": "xuanpin"
   },
@@ -242,7 +242,7 @@
   {
    "id": "tokconnect-search",
    "name": "TokConnect TikTok 搜索榜",
-   "tier": "T1",
+   "tier": "T2",
    "url": "local:data/feeds/tokconnect-search.xml",
    "category_hint": "xuanpin"
   },
