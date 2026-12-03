@@ -1390,6 +1390,12 @@ GTRENDS_DENY = re.compile(
     #   调整加密指数、加仓 SHIB/PEPE 的新闻，加密货币交易所/指数新闻不是
     #   跨境选品信号。本轮在生成后、推送前拦住，线上未出现。只加 "coinbase"。---
     r"|coinbase"
+    # --- 2026-12-03 补：第 88 次漏网（本轮 "ethereum price"，首条新闻是
+    #   BloomingBit 以太坊价格新闻，标题里的 "$+数字" 被 gate 的 $+数字
+    #   规则当成商品价格信号放行，本轮在生成后、推送前拦住，线上未出现。
+    #   加密货币价格新闻不是跨境选品信号。只加 "ethereum"；gate 里的
+    #   $+数字保留，真实价格热搜不受影响。---
+    r"|ethereum"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
