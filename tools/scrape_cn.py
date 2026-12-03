@@ -136,6 +136,19 @@ def scrape_dsb():
         t_clean = clean(t)
         if "医药" in t_clean and ("签署" in t_clean or "战略合作" in t_clean):
             continue
+        # 2026-12-03：奖学金公布、公益助残、无障碍出行、Robotaxi 是纯国内
+        #   非电商新闻，与跨境选品无关，且会进入首页时间线（时间线按时间取
+        #   前 100 条，不按分数）。此前 16:15 轮次已下架同类 4 条。
+        #   规则只拦这四类窄模式：含“奖学金”拦；“公益”须同时含助力/残障/
+        #   捐赠/帮扶才拦（跨境电商公益培训、助农公益不受影响）；含
+        #   “Robotaxi”/“听障”拦。代价：跨境公益助农类新闻若只经电商报
+        #   进来且标题同时命中会被拦，可经其余信源进入。
+        if "奖学金" in t_clean:
+            continue
+        if "公益" in t_clean and any(w in t_clean for w in ("助力", "残障", "捐赠", "帮扶")):
+            continue
+        if "Robotaxi" in t_clean or "听障" in t_clean:
+            continue
         # 在该条目附近找 published_at
         window = h[max(0, m.start() - 600):m.end() + 1200]
         dm = re.search(r'"published_at":"(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2})"', window)
