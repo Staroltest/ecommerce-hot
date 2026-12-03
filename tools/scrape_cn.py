@@ -1409,6 +1409,13 @@ GTRENDS_DENY = re.compile(
     #   加密货币价格新闻不是跨境选品信号。只加 "ethereum"；gate 里的
     #   $+数字保留，真实价格热搜不受影响。---
     r"|ethereum"
+    # --- 2026-12-03 补：第 89 次漏网（本轮 "stake"，首条新闻是
+    #   WSJ "Safran Agrees to $4 Billion Deal to Buy Night-Vision Goggle
+    #   Maker Theon"，法国军工巨头赛峰收购夜视仪制造商 Theon 的并购新闻，
+    #   标题里的 "$4 Billion" 被 gate 的 $+数字规则当成商品价格信号放行，
+    #   本轮在入库前拦住。军工并购新闻不是跨境选品信号。只加 "stake"；
+    #   gate 里的 $+数字保留，真实价格热搜不受影响。---
+    r"|stake"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
