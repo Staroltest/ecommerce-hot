@@ -149,6 +149,15 @@ def scrape_dsb():
             continue
         if "Robotaxi" in t_clean or "听障" in t_clean:
             continue
+        # 2026-12-03：标题含“发生性关系”/“出轨”的是名人性丑闻八卦（本轮
+        #   电商报“黄仁勋承认跟黄乐多次发生性关系”，2026-11-25 还有同类
+        #   “黄仁勋摊牌了，自爆不止出轨两次”），与跨境选品无关且涉诽谤风险，
+        #   绝不能上站；“淘宝闪购”是纯国内即时零售业务（本轮“淘宝闪购再建
+        #   3万个骑士友好社区”），属国内电商内容，本站不收。规则均为窄标题
+        #   匹配，正常跨境新闻不受影响。代价：“出轨”在物流语境可指列车脱轨，
+        #   极小概率误拦中欧班列事故新闻，可经其余信源进入。
+        if "发生性关系" in t_clean or "出轨" in t_clean or "淘宝闪购" in t_clean:
+            continue
         # 在该条目附近找 published_at
         window = h[max(0, m.start() - 600):m.end() + 1200]
         dm = re.search(r'"published_at":"(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2})"', window)
