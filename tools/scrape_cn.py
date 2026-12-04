@@ -1425,6 +1425,19 @@ GTRENDS_DENY = re.compile(
     #   本轮在入库前拦住。军工并购新闻不是跨境选品信号。只加 "stake"；
     #   gate 里的 $+数字保留，真实价格热搜不受影响。---
     r"|stake"
+    # --- 2026-12-04 补：第 90 次漏网（本轮 "kristi noem"，首条新闻是
+    #   People "kristi noem finalizes divorce and secures usd500k
+    #   settlement from husband bryon noem after 34 years of marriage"，
+    #   美国政客离婚分财产新闻，标题里的 "$500k" 被 gate 的 $+数字规则
+    #   当成商品价格信号放行，冲进热点第 11 名。政客私生活新闻不是选品
+    #   信号。只加 "kristi noem"；gate 里的 $+数字保留，真实价格热搜
+    #   不受影响。---
+    r"|kristi\s+noem"
+    # --- 2026-12-04 补：第 91 次漏网（本轮 "nitrous"，首条新闻是 Fox5
+    #   San Diego "san diego smokers nitrous oxide lawsuit"，笑气滥用
+    #   诉讼新闻，不是选品信号，本轮进首页时间线。只加 "nitrous"；代价：
+    #   含该词的商品热搜（如奶油气弹）也会被拦，接受这点。---
+    r"|nitrous"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
