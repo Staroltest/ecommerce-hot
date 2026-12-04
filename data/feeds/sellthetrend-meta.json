@@ -69,7 +69,7 @@
   "margin": "69.68%",
   "competition": "low"
  },
- "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=L09SspZObakrWJuFoB8FWUcVpEbTadq0&location=handpicked": {
+ "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=wlK3vFcPcQcCVw3Iws5XycCPwJ0HlOwu&location=handpicked": {
   "kind": "weekly",
   "rank": 1,
   "niche": "Baby & Parenting Essentials",
@@ -78,7 +78,7 @@
    "Smart Home Electronics & Tech Gadgets",
    "Hobby & Creative Kits"
   ],
-  "margin": "64.72%",
+  "margin": "64.97%",
   "competition": "low"
  },
  "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=5mi9Vy2DL6Xaaz8xNZE8vcW3YAds5ahJ&location=handpicked": {
@@ -92,14 +92,16 @@
   "margin": "73.35%",
   "competition": "low"
  },
- "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=n2AuruAmSAB5BUVAc6cVmLa6EiFZzA41&location=handpicked": {
+ "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=VmdkfrRVSvdlRbRUUcDty4KKBMVz9KTJ&location=handpicked": {
   "kind": "weekly",
   "rank": 1,
   "niche": "Cooking & Kitchen Gadgets",
   "niches": [
-   "Cooking & Kitchen Gadgets"
+   "Cooking & Kitchen Gadgets",
+   "Home Improvement & Decor",
+   "Tools & DIY Hardware"
   ],
-  "margin": "68.67%",
+  "margin": "69.98%",
   "competition": "low"
  },
  "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=HP5F7PLtTEsrWEQUfTLUPkk8Fs6SWPQQ&location=handpicked": {
@@ -139,8 +141,7 @@
   "rank": 1,
   "niche": "Garden & Patio Essentials",
   "niches": [
-   "Garden & Patio Essentials",
-   "Home Improvement & Decor"
+   "Garden & Patio Essentials"
   ],
   "margin": "68.49%",
   "competition": "low"
@@ -204,16 +205,6 @@
    "Phone Accessories"
   ],
   "margin": "62.27%",
-  "competition": "low"
- },
- "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=vajvMiKOIEJh82iDoqYn0BgTRCImsJhS&location=handpicked": {
-  "kind": "weekly",
-  "rank": 1,
-  "niche": "Tools & DIY Hardware",
-  "niches": [
-   "Tools & DIY Hardware"
-  ],
-  "margin": "69.34%",
   "competition": "low"
  }
 }
