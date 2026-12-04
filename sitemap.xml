@@ -17,8 +17,8 @@
 <url><loc>https://ecommerce-hot.pages.dev/feed.xml</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/topics/%E8%B7%A8%E5%A2%83.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/topics/%E5%A2%9E%E9%95%BF.html</loc><lastmod>2026-12-04</lastmod></url>
-<url><loc>https://ecommerce-hot.pages.dev/topics/sales.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/topics/data.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://ecommerce-hot.pages.dev/topics/sales.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/topics/%E7%89%A9%E6%B5%81.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/topics/tools.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/topics/live.html</loc><lastmod>2026-12-04</lastmod></url>
@@ -3293,7 +3293,6 @@
 <url><loc>https://ecommerce-hot.pages.dev/items/093597fe74caf228a7c1431313fd624d153f801d.html</loc><lastmod>2026-11-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/items/575632907092ad8e781c9889cebd602bc0fe20e4.html</loc><lastmod>2026-11-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/items/a830b1bbc349d572a5fe4e990ec64bae18e85813.html</loc><lastmod>2026-11-04</lastmod></url>
-<url><loc>https://ecommerce-hot.pages.dev/items/d40a479f54b4f82713a5861d23983f6128415f25.html</loc><lastmod>2026-11-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/items/ac3ca21e7626d7304f4f248f4ad0e1327bb81fff.html</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/items/70a3d9ddea38e1c3089acd0f4210bd12d770da24.html</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/items/8d43987269a680bb09799a748c07a000dad00d01.html</loc><lastmod>2026-11-30</lastmod></url>
@@ -4009,6 +4008,17 @@
 <url><loc>https://ecommerce-hot.pages.dev/items/67eb0df147b4b6265d52a5047e2fb3989a5f8cf1.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/items/08819a8b0188dfb41d3834915d8189d48cce444f.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/items/b779e47a4feabcbb4d74f7e32f5e37fff1699a06.html</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://ecommerce-hot.pages.dev/items/d3b0aae21b7a219d300e2325e8b60acfdcd89183.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://ecommerce-hot.pages.dev/items/00ec499a8307fbf6ea6a69e256867e483d0b5788.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://ecommerce-hot.pages.dev/items/77ae09519fdadcaffd0e5f6851161dedbe818349.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://ecommerce-hot.pages.dev/items/7a52480d66573da32e20c49af193411f1720dd6f.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://ecommerce-hot.pages.dev/items/32e5821428d5594c8abb588a706b492633323fb7.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://ecommerce-hot.pages.dev/items/f961262b2b3501eb875b5169245b5036c45424bf.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://ecommerce-hot.pages.dev/items/658a7ae24684b9073c13e0913f36cf08635c6945.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://ecommerce-hot.pages.dev/items/7157ae791d579e23c6e01765c2798730ab393ce9.html</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://ecommerce-hot.pages.dev/items/ce186af4c077dd2840a72c0798b97cad5e3c2689.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://ecommerce-hot.pages.dev/items/41d6b29082707f79b969d820cd8253dc30404a5e.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://ecommerce-hot.pages.dev/items/b92f94056e4efa608a8b9588a2f0de28f66336d0.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/daily/2026-12-04.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/daily/2026-12-03.html</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/daily/2026-12-02.html</loc><lastmod>2026-12-02</lastmod></url>
@@ -4052,8 +4062,8 @@
 <url><loc>https://ecommerce-hot.pages.dev/en/daily/archive.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/en/topics/%E8%B7%A8%E5%A2%83.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/en/topics/%E5%A2%9E%E9%95%BF.html</loc><lastmod>2026-12-04</lastmod></url>
-<url><loc>https://ecommerce-hot.pages.dev/en/topics/sales.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/en/topics/data.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://ecommerce-hot.pages.dev/en/topics/sales.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/en/topics/%E7%89%A9%E6%B5%81.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/en/topics/tools.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/en/topics/live.html</loc><lastmod>2026-12-04</lastmod></url>
@@ -7328,7 +7338,6 @@
 <url><loc>https://ecommerce-hot.pages.dev/en/items/093597fe74caf228a7c1431313fd624d153f801d.html</loc><lastmod>2026-11-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/en/items/575632907092ad8e781c9889cebd602bc0fe20e4.html</loc><lastmod>2026-11-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/en/items/a830b1bbc349d572a5fe4e990ec64bae18e85813.html</loc><lastmod>2026-11-04</lastmod></url>
-<url><loc>https://ecommerce-hot.pages.dev/en/items/d40a479f54b4f82713a5861d23983f6128415f25.html</loc><lastmod>2026-11-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/en/items/ac3ca21e7626d7304f4f248f4ad0e1327bb81fff.html</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/en/items/70a3d9ddea38e1c3089acd0f4210bd12d770da24.html</loc><lastmod>2026-11-30</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/en/items/8d43987269a680bb09799a748c07a000dad00d01.html</loc><lastmod>2026-11-30</lastmod></url>
@@ -8044,6 +8053,17 @@
 <url><loc>https://ecommerce-hot.pages.dev/en/items/67eb0df147b4b6265d52a5047e2fb3989a5f8cf1.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/en/items/08819a8b0188dfb41d3834915d8189d48cce444f.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/en/items/b779e47a4feabcbb4d74f7e32f5e37fff1699a06.html</loc><lastmod>2026-12-02</lastmod></url>
+<url><loc>https://ecommerce-hot.pages.dev/en/items/d3b0aae21b7a219d300e2325e8b60acfdcd89183.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://ecommerce-hot.pages.dev/en/items/00ec499a8307fbf6ea6a69e256867e483d0b5788.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://ecommerce-hot.pages.dev/en/items/77ae09519fdadcaffd0e5f6851161dedbe818349.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://ecommerce-hot.pages.dev/en/items/7a52480d66573da32e20c49af193411f1720dd6f.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://ecommerce-hot.pages.dev/en/items/32e5821428d5594c8abb588a706b492633323fb7.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://ecommerce-hot.pages.dev/en/items/f961262b2b3501eb875b5169245b5036c45424bf.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://ecommerce-hot.pages.dev/en/items/658a7ae24684b9073c13e0913f36cf08635c6945.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://ecommerce-hot.pages.dev/en/items/7157ae791d579e23c6e01765c2798730ab393ce9.html</loc><lastmod>2026-12-03</lastmod></url>
+<url><loc>https://ecommerce-hot.pages.dev/en/items/ce186af4c077dd2840a72c0798b97cad5e3c2689.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://ecommerce-hot.pages.dev/en/items/41d6b29082707f79b969d820cd8253dc30404a5e.html</loc><lastmod>2026-12-04</lastmod></url>
+<url><loc>https://ecommerce-hot.pages.dev/en/items/b92f94056e4efa608a8b9588a2f0de28f66336d0.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/en/daily/2026-12-04.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/en/daily/2026-12-03.html</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/en/daily/2026-12-02.html</loc><lastmod>2026-12-02</lastmod></url>
@@ -8198,6 +8218,7 @@
 <url><loc>https://ecommerce-hot.pages.dev/items/cf87befe7fb792e896cf2fb424b4ae1ee1f02640.html</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/items/d35cfbe9de830f2b118a7e91cf5e1acf11a46f75.html</loc><lastmod>2026-11-20</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/items/d3b8da89eba9f537c6d7c04415bbc735cd9f4644.html</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://ecommerce-hot.pages.dev/items/d40a479f54b4f82713a5861d23983f6128415f25.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/items/d59e717242513fcf4be80f0ac64172ad423810be.html</loc><lastmod>2026-11-14</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/items/d6a13e45e86a4b4af1819a1c62eb860ee1fb8bcb.html</loc><lastmod>2026-11-20</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/items/d718d22c717bcb6c64f0da9d310b0a17165338a2.html</loc><lastmod>2026-11-26</lastmod></url>
@@ -8346,6 +8367,7 @@
 <url><loc>https://ecommerce-hot.pages.dev/en/items/cf87befe7fb792e896cf2fb424b4ae1ee1f02640.html</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/en/items/d35cfbe9de830f2b118a7e91cf5e1acf11a46f75.html</loc><lastmod>2026-11-20</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/en/items/d3b8da89eba9f537c6d7c04415bbc735cd9f4644.html</loc><lastmod>2026-12-01</lastmod></url>
+<url><loc>https://ecommerce-hot.pages.dev/en/items/d40a479f54b4f82713a5861d23983f6128415f25.html</loc><lastmod>2026-12-04</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/en/items/d6a13e45e86a4b4af1819a1c62eb860ee1fb8bcb.html</loc><lastmod>2026-11-20</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/en/items/d718d22c717bcb6c64f0da9d310b0a17165338a2.html</loc><lastmod>2026-11-26</lastmod></url>
 <url><loc>https://ecommerce-hot.pages.dev/en/items/d7aab30b6818241d33f5a3fc23d87e494884ca9d.html</loc><lastmod>2026-11-19</lastmod></url>
