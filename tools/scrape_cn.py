@@ -1438,6 +1438,13 @@ GTRENDS_DENY = re.compile(
     #   诉讼新闻，不是选品信号，本轮进首页时间线。只加 "nitrous"；代价：
     #   含该词的商品热搜（如奶油气弹）也会被拦，接受这点。---
     r"|nitrous"
+    # --- 2026-12-04 补：第 92 次漏网（本轮 "jensen huang security
+    #   clearance"，首条新闻是 CNN "jensen huang high-level security
+    #   clearance"，英伟达 CEO 获高级别安全许可的政治新闻，不是选品
+    #   信号，本轮冲进热点第 11 名。只加 "jensen huang"；代价：含该
+    #   词的商品热搜（如英伟达显卡）也会被拦，接受这点（同 #83 elon musk
+    #   的处理）。---
+    r"|jensen\s+huang"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
