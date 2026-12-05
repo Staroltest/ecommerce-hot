@@ -1450,6 +1450,11 @@ GTRENDS_DENY = re.compile(
     #   信号，本轮冲进热点第 10 名。只加 "hilary duff"；代价：含该
     #   词的商品热搜也会被拦，接受这点。---
     r"|hilary\s+duff"
+    # --- 2026-12-05 补：第 94 次漏网（本轮 "martha stewart"，首条新闻是
+    #   Yahoo Lifestyle "kohls 10 martha stewart dog products"，明星同名
+    #   宠物用品导购，不是选品信号，本轮进首页时间线与热点。只加 "martha
+    #   stewart"；代价：含该词的商品热搜也会被拦，接受这点。---
+    r"|martha\s+stewart"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
