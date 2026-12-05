@@ -1464,6 +1464,11 @@ GTRENDS_DENY = re.compile(
     #   "l.l.bean / ll bean"（\b 词界，避免 "well bean" 这类误伤）；
     #   代价：含该词的商品热搜也会被拦，接受这点。---
     r"|\bl\.?l\.?\s*bean\b"
+    # --- 2026-12-05 补：第 96 次漏网（本轮 "jaden smith"，首条新闻是
+    #   WWD "best shoes 2026 fnaas red carpet photos"，明星红毯鞋款图集，
+    #   不是选品信号，本轮冲进热点第 1 名。只加 "jaden smith"；代价：含该
+    #   词的商品热搜也会被拦，接受这点。---
+    r"|jaden\s+smith"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
