@@ -1455,6 +1455,15 @@ GTRENDS_DENY = re.compile(
     #   宠物用品导购，不是选品信号，本轮进首页时间线与热点。只加 "martha
     #   stewart"；代价：含该词的商品热搜也会被拦，接受这点。---
     r"|martha\s+stewart"
+    # --- 2026-12-05 补：第 95 次漏网（本轮 L.L.Bean 一组两条："ll bean
+    #   stores"，首条新闻是 Nacional "where is ll bean opening new
+    #   stores 2027"，零售商 2027 年新开门店扩张新闻，标题里的 "stores"
+    #   被 gate 当成商品信号放行，冲进热点第 8 名；"l.l.bean"，首条新闻
+    #   是 Yahoo Finance "l l bean exits entire..." 公司业务新闻，冲进
+    #   热点第 11 名。零售商门店扩张/公司业务新闻不是选品信号。只加
+    #   "l.l.bean / ll bean"（\b 词界，避免 "well bean" 这类误伤）；
+    #   代价：含该词的商品热搜也会被拦，接受这点。---
+    r"|\bl\.?l\.?\s*bean\b"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
