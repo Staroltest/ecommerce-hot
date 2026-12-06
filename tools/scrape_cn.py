@@ -1469,6 +1469,12 @@ GTRENDS_DENY = re.compile(
     #   不是选品信号，本轮冲进热点第 1 名。只加 "jaden smith"；代价：含该
     #   词的商品热搜也会被拦，接受这点。---
     r"|jaden\s+smith"
+    # --- 2026-12-06 补：第 97 次漏网（本轮 "jeff bezos"，首条新闻是
+    #   CBS "jeff bezos lauren sanchez miami-dade homeless trust 5
+    #   million grant"，慈善捐款新闻，标题里的 "$5 million" 被 gate 当成
+    #   金额信号放行，冲进热点。只加 "jeff bezos"；代价：含该词的商品
+    #   热搜也会被拦，接受这点。---
+    r"|jeff\s+bezos"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
