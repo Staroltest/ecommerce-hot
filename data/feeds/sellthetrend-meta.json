@@ -59,14 +59,15 @@
   "stats": "$14,625 Estimated Monthly Revenue. Buy for $14.09, sell for $29.95, profit $15.86.",
   "month": "Updated for December 2026"
  },
- "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=DZbYHqnmAsMl90lC4lg7KEM6DdidUCb0&location=handpicked": {
+ "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=CpmlVTL0SF6b6Ctd5hdLbTdXH6CJhEBz&location=handpicked": {
   "kind": "weekly",
   "rank": 1,
   "niche": "Automotive Accessories",
   "niches": [
-   "Automotive Accessories"
+   "Automotive Accessories",
+   "Travel & Digital Nomad Gear"
   ],
-  "margin": "69.68%",
+  "margin": "67.48%",
   "competition": "low"
  },
  "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=wlK3vFcPcQcCVw3Iws5XycCPwJ0HlOwu&location=handpicked": {
@@ -130,8 +131,7 @@
   "niche": "Fitness & Exercise",
   "niches": [
    "Fitness & Exercise",
-   "Sports",
-   "Travel & Digital Nomad Gear"
+   "Sports"
   ],
   "margin": "69.81%",
   "competition": "low"
@@ -186,15 +186,14 @@
   "margin": "64.51%",
   "competition": "low"
  },
- "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=lZjmkdfZKhgocZa5aq1Td3dj1Obf09mu&location=handpicked": {
+ "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=2Ry587RAhg3X9QtcUaoyHGqExHD2z5JA&location=handpicked": {
   "kind": "weekly",
   "rank": 1,
   "niche": "Pet",
   "niches": [
-   "Pet",
-   "Seasonal"
+   "Pet"
   ],
-  "margin": "72.13%",
+  "margin": "72.48%",
   "competition": "low"
  },
  "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=ekiHe7OroWerbQSzsCwI9LNuUuWgYpHn&location=handpicked": {
@@ -205,6 +204,16 @@
    "Phone Accessories"
   ],
   "margin": "62.27%",
+  "competition": "low"
+ },
+ "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=lZjmkdfZKhgocZa5aq1Td3dj1Obf09mu&location=handpicked": {
+  "kind": "weekly",
+  "rank": 1,
+  "niche": "Seasonal",
+  "niches": [
+   "Seasonal"
+  ],
+  "margin": "70.67%",
   "competition": "low"
  }
 }
