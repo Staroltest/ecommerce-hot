@@ -1500,6 +1500,13 @@ GTRENDS_DENY = re.compile(
     #   jeff bezos 同一系统性原因：$+数字门槛）。只加 "tiktok settlement"；
     #   代价：含该词的商品热搜也会被拦，接受这点。---
     r"|tiktok\s+settlement"
+    # --- 2026-12-07 补：第 101 次漏网（本轮 "crwv"，首条新闻是 Quiver
+    #   Quantitative "CoreWeave Plans $3 Billion Stock and Warrant
+    #   Offering"，CoreWeave 股票发行新闻，标题里的 "$3 Billion" 被 gate
+    #   当成金额信号放行（与第 97、100 次同一系统性原因：$+数字门槛），
+    #   单字标题规则也被 "$3 Billion" 救回，冲进热点第 1 名。只加
+    #   "crwv / coreweave"；代价：含该词的商品热搜也会被拦，接受这点。---
+    r"|crwv|coreweave"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
