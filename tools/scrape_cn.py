@@ -1488,6 +1488,11 @@ GTRENDS_DENY = re.compile(
     #   本轮进首页时间线。只加 "taylor swift"；代价：含该词的商品
     #   热搜也会被拦，接受这点。---
     r"|taylor\s+swift"
+    # --- 2026-12-07 补：第 99 次漏网（本轮 "polymarket"，首条新闻是
+    #   Rotowire "polymarket washington promo code"，预测市场博彩推广码
+    #   文章，不是选品信号，本轮冲进热点第 6 名。只加 "polymarket"；代价：
+    #   含该词的商品热搜也会被拦，接受这点。---
+    r"|polymarket"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
