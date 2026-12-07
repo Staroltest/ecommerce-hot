@@ -158,6 +158,13 @@ def scrape_dsb():
         #   极小概率误拦中欧班列事故新闻，可经其余信源进入。
         if "发生性关系" in t_clean or "出轨" in t_clean or "淘宝闪购" in t_clean:
             continue
+        # 2026-12-07：标题同时含“抽”和“卡”的是消费抽奖卡券促销（本轮
+        #   京东图书“抽百元图书卡读年度好书”），纯国内促销，与跨境选品
+        #   无关，且会进入首页时间线。规则只拦“抽卡”组合，正常跨境新闻
+        #   不受影响。代价：含“抽卡”的跨境抽奖/盲盒类新闻若只经电商报
+        #   进来会被拦，可经其余信源进入。
+        if "抽" in t_clean and "卡" in t_clean:
+            continue
         # 在该条目附近找 published_at
         window = h[max(0, m.start() - 600):m.end() + 1200]
         dm = re.search(r'"published_at":"(\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2})"', window)
