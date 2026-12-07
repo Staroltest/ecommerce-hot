@@ -1475,6 +1475,12 @@ GTRENDS_DENY = re.compile(
     #   金额信号放行，冲进热点。只加 "jeff bezos"；代价：含该词的商品
     #   热搜也会被拦，接受这点。---
     r"|jeff\s+bezos"
+    # --- 2026-12-07 补：第 98 次漏网（本轮 "taylor swift toy story 5
+    #   black dress"，首条新闻是 People "taylor swift wears black
+    #   dress at toy story 5 la event"，明星红毯八卦，不是选品信号，
+    #   本轮进首页时间线。只加 "taylor swift"；代价：含该词的商品
+    #   热搜也会被拦，接受这点。---
+    r"|taylor\s+swift"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
