@@ -1507,6 +1507,18 @@ GTRENDS_DENY = re.compile(
     #   单字标题规则也被 "$3 Billion" 救回，冲进热点第 1 名。只加
     #   "crwv / coreweave"；代价：含该词的商品热搜也会被拦，接受这点。---
     r"|crwv|coreweave"
+    # --- 2026-12-08 补：第 102 次漏网（本轮 "u.s. federal deficit stimulus
+    #   economy"，首条新闻是 Fortune 美国经济增长/GDP/联邦预算赤字文章，
+    #   宏观经济新闻，不是选品信号，本轮冲进热点第 5 名。只加
+    #   "federal deficit"；代价：含该词的商品热搜也会被拦，接受这点。---
+    r"|federal\s+deficit"
+    # --- 2026-12-08 补：第 103 次漏网（本轮 "irs federal scholarship tax
+    #   credit 2027"，首条新闻是 Yahoo Finance 联邦奖学金税收抵免文章，
+    #   标题里的金额（URL 含 worth-up-to-1700）被 gate 当成金额信号放行
+    #   （与第 97、100、101 次同一系统性原因：$+数字门槛），本轮冲进热点
+    #   第 6 名。只加 "scholarship tax credit"；代价：含该词的商品热搜
+    #   也会被拦，接受这点。---
+    r"|scholarship\s+tax\s+credit"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
