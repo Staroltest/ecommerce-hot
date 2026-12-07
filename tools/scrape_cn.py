@@ -1493,6 +1493,13 @@ GTRENDS_DENY = re.compile(
     #   文章，不是选品信号，本轮冲进热点第 6 名。只加 "polymarket"；代价：
     #   含该词的商品热搜也会被拦，接受这点。---
     r"|polymarket"
+    # --- 2026-12-07 补：第 100 次漏网（本轮 "tiktok settlement funds
+    #   washington makeover"，首条新闻是 NYT "Trump Administration Used
+    #   $300 Million TikTok Settlement to Fund D.C. Makeover"，政治新闻，
+    #   标题里的 "$300 Million" 被 gate 当成金额信号放行（与第 97 次
+    #   jeff bezos 同一系统性原因：$+数字门槛）。只加 "tiktok settlement"；
+    #   代价：含该词的商品热搜也会被拦，接受这点。---
+    r"|tiktok\s+settlement"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
