@@ -59,18 +59,20 @@
   "stats": "$14,625 Estimated Monthly Revenue. Buy for $14.09, sell for $29.95, profit $15.86.",
   "month": "Updated for December 2026"
  },
- "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=CpmlVTL0SF6b6Ctd5hdLbTdXH6CJhEBz&location=handpicked": {
+ "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=bUOCV7xOghY2JCakleBlicrQN2PikG2y&location=handpicked": {
   "kind": "weekly",
   "rank": 1,
   "niche": "Automotive Accessories",
   "niches": [
    "Automotive Accessories",
+   "Outdoor & Survival Gear",
+   "Sports",
    "Travel & Digital Nomad Gear"
   ],
-  "margin": "67.48%",
+  "margin": "67.76%",
   "competition": "low"
  },
- "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=wlK3vFcPcQcCVw3Iws5XycCPwJ0HlOwu&location=handpicked": {
+ "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=l6VNN4t78pEAAs5KWYqnOIVNyRrREHDS&location=handpicked": {
   "kind": "weekly",
   "rank": 1,
   "niche": "Baby & Parenting Essentials",
@@ -79,7 +81,7 @@
    "Smart Home Electronics & Tech Gadgets",
    "Hobby & Creative Kits"
   ],
-  "margin": "64.97%",
+  "margin": "64.46%",
   "competition": "low"
  },
  "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=5mi9Vy2DL6Xaaz8xNZE8vcW3YAds5ahJ&location=handpicked": {
@@ -99,8 +101,7 @@
   "niche": "Cooking & Kitchen Gadgets",
   "niches": [
    "Cooking & Kitchen Gadgets",
-   "Home Improvement & Decor",
-   "Tools & DIY Hardware"
+   "Home Improvement & Decor"
   ],
   "margin": "69.98%",
   "competition": "low"
@@ -130,8 +131,7 @@
   "rank": 1,
   "niche": "Fitness & Exercise",
   "niches": [
-   "Fitness & Exercise",
-   "Sports"
+   "Fitness & Exercise"
   ],
   "margin": "69.81%",
   "competition": "low"
@@ -166,16 +166,6 @@
   "margin": "74.01%",
   "competition": "low"
  },
- "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=9n45Fafq0jyg3k2eoh7RkYgtVxV6UnF2&location=handpicked": {
-  "kind": "weekly",
-  "rank": 1,
-  "niche": "Outdoor & Survival Gear",
-  "niches": [
-   "Outdoor & Survival Gear"
-  ],
-  "margin": "71.15%",
-  "competition": "low"
- },
  "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=rtPbzJlIyZ9O5iMPJuanN6UeVKEOjouj&location=handpicked": {
   "kind": "weekly",
   "rank": 1,
@@ -186,14 +176,14 @@
   "margin": "64.51%",
   "competition": "low"
  },
- "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=2Ry587RAhg3X9QtcUaoyHGqExHD2z5JA&location=handpicked": {
+ "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=8U5BrRj0DGYOfxWLYRStTeRIcksGYQ65&location=handpicked": {
   "kind": "weekly",
   "rank": 1,
   "niche": "Pet",
   "niches": [
    "Pet"
   ],
-  "margin": "72.48%",
+  "margin": "72.63%",
   "competition": "low"
  },
  "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=ekiHe7OroWerbQSzsCwI9LNuUuWgYpHn&location=handpicked": {
@@ -206,14 +196,24 @@
   "margin": "62.27%",
   "competition": "low"
  },
- "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=lZjmkdfZKhgocZa5aq1Td3dj1Obf09mu&location=handpicked": {
+ "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=NZJqBU3rIl6fLHogy1gHfadRdRKRWpv3&location=handpicked": {
   "kind": "weekly",
   "rank": 1,
   "niche": "Seasonal",
   "niches": [
    "Seasonal"
   ],
-  "margin": "70.67%",
+  "margin": "71.33%",
+  "competition": "low"
+ },
+ "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=2rzS7CISYdqyttVQlR6qtdqpmWZUembR&location=handpicked": {
+  "kind": "weekly",
+  "rank": 1,
+  "niche": "Tools & DIY Hardware",
+  "niches": [
+   "Tools & DIY Hardware"
+  ],
+  "margin": "73.08%",
   "competition": "low"
  }
 }
