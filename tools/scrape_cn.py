@@ -1525,6 +1525,16 @@ GTRENDS_DENY = re.compile(
     #   gate，本轮进首页时间线。只加 "north west"；代价：含该词的商品
     #   热搜也会被拦，接受这点。---
     r"|north\s+west"
+    # --- 2026-12-08 补：第 105 次漏网（本轮 "nvidia 5 year share
+    #   forecast"，首条新闻是 Yahoo Finance 英伟达 5 万亿美元市值预测，
+    #   股票预测新闻，不是选品信号，金额被 gate 放行。只加
+    #   "share forecast"；代价：含该词的商品热搜也会被拦，接受。---
+    r"|share\s+forecast"
+    # --- 2026-12-08 补：第 106 次漏网（本轮 "magnolia cove north
+    #   carolina"，首条新闻是 Fox News 北卡 HOA 2500 美元费用纠纷，
+    #   房产/HOA 新闻，不是选品信号，金额被 gate 放行。只加
+    #   "magnolia cove"；代价：含该词的商品热搜也会被拦，接受。---
+    r"|magnolia\s+cove"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
