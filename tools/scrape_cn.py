@@ -1519,6 +1519,12 @@ GTRENDS_DENY = re.compile(
     #   第 6 名。只加 "scholarship tax credit"；代价：含该词的商品热搜
     #   也会被拦，接受这点。---
     r"|scholarship\s+tax\s+credit"
+    # --- 2026-12-08 补：第 104 次漏网（本轮 "north west"，首条新闻是
+    #   People "North West Says She Went to Fashion School"，明星子女
+    #   八卦，不是选品信号，新闻里的 "fashion" 把人名规则救回又通过了
+    #   gate，本轮进首页时间线。只加 "north west"；代价：含该词的商品
+    #   热搜也会被拦，接受这点。---
+    r"|north\s+west"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
