@@ -1554,6 +1554,11 @@ GTRENDS_DENY = re.compile(
     #   时尚史新闻，dress 类目词被 gate 放行，不是选品信号。只加
     #   "princess diana"；代价：含该词的商品热搜也会被拦，接受。---
     r"|princess\s+diana"
+    # --- 2026-12-10 补：第 111 次漏网（本轮 "red lobster feast"，首条
+    #   新闻是 Southern Living 红龙虾餐厅大餐促销文章，餐饮促销，
+    #   不是选品信号。只加 "red lobster"；代价：含该词的商品热搜
+    #   也会被拦，接受这点。---
+    r"|red\s+lobster"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
