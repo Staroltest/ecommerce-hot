@@ -1549,6 +1549,11 @@ GTRENDS_DENY = re.compile(
     #   不是选品信号。只加 "floyd mayweather"；代价：含该词的商品
     #   热搜也会被拦，接受。---
     r"|floyd\s+mayweather"
+    # --- 2026-12-10 补：第 110 次漏网（本轮 "princess diana revenge
+    #   dress"，首条新闻是 NYT 戴安娜王妃“复仇裙”拍卖文章，名人
+    #   时尚史新闻，dress 类目词被 gate 放行，不是选品信号。只加
+    #   "princess diana"；代价：含该词的商品热搜也会被拦，接受。---
+    r"|princess\s+diana"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
