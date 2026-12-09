@@ -1544,6 +1544,11 @@ GTRENDS_DENY = re.compile(
     #   Yahoo 电影票房文章，影视新闻，不是选品信号。只加
     #   "avengers endgame"；代价：含该词的商品热搜也会被拦，接受。---
     r"|avengers\s+endgame"
+    # --- 2026-12-09 补：第 109 次漏网（本轮 "floyd mayweather"，首条
+    #   新闻是 Yahoo Entertainment 名人八卦，金额被 gate 放行，
+    #   不是选品信号。只加 "floyd mayweather"；代价：含该词的商品
+    #   热搜也会被拦，接受。---
+    r"|floyd\s+mayweather"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
