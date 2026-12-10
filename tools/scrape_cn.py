@@ -1573,6 +1573,15 @@ GTRENDS_DENY = re.compile(
     #   金额被 gate 放行，不是选品信号。只加 "tax the rich"；
     #   代价：含该词的商品热搜也会被拦，接受这点。---
     r"|tax\s+the\s+rich"
+    # --- 2026-12-10 补：第 115 次漏网（本轮 "apple iphone settlement"，首条
+    #   新闻是 Yahoo Finance Apple 或向 iPhone 用户赔付最高 95 美元，集体
+    #   和解/索赔新闻，金额被 gate 放行，冲进热点第 1 名，不是选品信号。
+    #   只加 "iphone settlement"；代价：含该词的商品热搜也会被拦，接受。---
+    r"|iphone\s+settlement"
+    # --- 2026-12-10 补：第 116 次漏网（本轮 "fortune feimster"，首条新闻是
+    #   Complex 名人离婚和解八卦，不是选品信号，冲进热点第 2 名。只加
+    #   "fortune feimster"；代价：含该词的商品热搜也会被拦，接受。---
+    r"|fortune\s+feimster"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 

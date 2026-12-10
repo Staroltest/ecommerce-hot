@@ -17665,7 +17665,7 @@
   "zh_oneliner": "千问办公上线餐饮版，大厂 AI 竞争延伸至收银台与后厨场景。"
  },
  "https://www.ebrun.com/20261210/728205.shtml": {
-  "zh_oneliner": "Claude 浏览器访问亚马逊卖家后台被拦截，但 API 通道仍可使用。"
+  "zh_oneliner": "Claude 浏览器访问亚马逊卖家后台被拦，但 API 通道仍可用。"
  },
  "https://www.dsb.cn/p/01m9ez13ks8wk6d0kwwqcjv2yc": {
   "zh_oneliner": "TikTok Shop 计划于 2027 年上半年进入加拿大市场。"
@@ -17915,5 +17915,12 @@
  },
  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zbnhrbXowVHpndlhjNE9WdWpVbE8xRkk0bGNaR3VFV1Y1OTNYb3BSTU4tMEZQU3BNM01fc255WTk3MURQa0huWjBNTGFVR1daeE1SQjFn?oc=5": {
   "zh_oneliner": "12月10日电商早报：淘天农产品十年销售超2万亿，拼多多自动收货缩至8天。"
+ },
+ "https://internetretailing.net/frasers-group-eyes-record-profits-as-luxury-strategy-pays-off": {
+  "zh_title": "Frasers Group 奢侈品战略奏效，有望创利润新高",
+  "zh_oneliner": "Frasers Group 推进奢侈品战略后，有望创下年度利润新高。"
+ },
+ "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1xWnNiRVJXZjRqZS1CU0tjQ1U5X3dXMFRCMm82dFBBZVZPRzNIRmltMnhQaWcwdGpCU3lrYzdSNHRLaHB6dHkyOVpMLVZfaXl2Rl83NDB3?oc=5": {
+  "zh_oneliner": "Claude 浏览器访问亚马逊卖家后台被拦，但 API 通道仍可用。"
  }
 }
