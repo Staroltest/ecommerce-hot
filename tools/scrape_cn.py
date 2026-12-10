@@ -1563,6 +1563,11 @@ GTRENDS_DENY = re.compile(
     #   新闻是 Artsy 艺术品页，名人艺术品，不是选品信号。只加
     #   "david letterman"；代价：含该词的商品热搜也会被拦，接受。---
     r"|david\s+letterman"
+    # --- 2026-12-10 补：第 113 次漏网（本轮 "loans"，首条新闻是
+    #   Hawaii News Now HECO 获 30 亿美元联邦贷款升级电网，能源/金融
+    #   新闻，金额被 gate 放行，不是选品信号。只加 "federal loan"；
+    #   代价：含该词的商品热搜也会被拦，接受。---
+    r"|federal\s+loan"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
