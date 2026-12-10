@@ -1559,6 +1559,10 @@ GTRENDS_DENY = re.compile(
     #   不是选品信号。只加 "red lobster"；代价：含该词的商品热搜
     #   也会被拦，接受这点。---
     r"|red\s+lobster"
+    # --- 2026-12-10 补：第 112 次漏网（本轮 "david letterman"，首条
+    #   新闻是 Artsy 艺术品页，名人艺术品，不是选品信号。只加
+    #   "david letterman"；代价：含该词的商品热搜也会被拦，接受。---
+    r"|david\s+letterman"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
