@@ -1592,6 +1592,10 @@ GTRENDS_DENY = re.compile(
     #   钱币收藏/拍卖新闻，金额被 gate 放行，不是选品信号。只加
     #   "usmint"；代价：含该词的商品热搜也会被拦，接受。---
     r"|usmint"
+    # --- 2026-12-11 补：第 119 次漏网（本轮 "rob ezell"，首条新闻是
+    #   stltoday 本地商业版文章，人名热搜，不是选品信号，进首页时间线
+    #   与热点页。只加 "rob ezell"；代价：含该词的商品热搜也会被拦，接受。---
+    r"|rob\s+ezell"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
