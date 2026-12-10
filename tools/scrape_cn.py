@@ -1582,6 +1582,11 @@ GTRENDS_DENY = re.compile(
     #   Complex 名人离婚和解八卦，不是选品信号，冲进热点第 2 名。只加
     #   "fortune feimster"；代价：含该词的商品热搜也会被拦，接受。---
     r"|fortune\s+feimster"
+    # --- 2026-12-10 补：第 117 次漏网（本轮 "ticketmaster"，首条新闻是
+    #   News12 Brooklyn Nets 与 Ticketmaster 给 10 名儿童假期购物慈善
+    #   新闻，holiday shopping 被 gate 放行，不是选品信号。只加
+    #   "ticketmaster"；代价：含该词的商品热搜也会被拦，接受。---
+    r"|ticketmaster"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
