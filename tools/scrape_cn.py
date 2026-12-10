@@ -1568,6 +1568,11 @@ GTRENDS_DENY = re.compile(
     #   新闻，金额被 gate 放行，不是选品信号。只加 "federal loan"；
     #   代价：含该词的商品热搜也会被拦，接受。---
     r"|federal\s+loan"
+    # --- 2026-12-10 补：第 114 次漏网（本轮 "taxes"，首条新闻是
+    #   Fox Business Mamdani 推 80 亿美元向富人加税，政治/税收新闻，
+    #   金额被 gate 放行，不是选品信号。只加 "tax the rich"；
+    #   代价：含该词的商品热搜也会被拦，接受这点。---
+    r"|tax\s+the\s+rich"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
