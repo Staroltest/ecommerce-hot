@@ -1587,6 +1587,11 @@ GTRENDS_DENY = re.compile(
     #   新闻，holiday shopping 被 gate 放行，不是选品信号。只加
     #   "ticketmaster"；代价：含该词的商品热搜也会被拦，接受。---
     r"|ticketmaster"
+    # --- 2026-12-11 补：第 118 次漏网（本轮 "usmint"，首条新闻是
+    #   CoinNews 250 枚 July 4th 银质 25 美分硬币拍出 473 万美元，
+    #   钱币收藏/拍卖新闻，金额被 gate 放行，不是选品信号。只加
+    #   "usmint"；代价：含该词的商品热搜也会被拦，接受。---
+    r"|usmint"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
