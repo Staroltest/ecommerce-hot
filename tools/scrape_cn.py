@@ -105,6 +105,11 @@ def scrape_cifnews():
     for m in re.finditer(r'<a[^>]*href="(https://www\.cifnews\.com/article/\d+)"[^>]*data-fetch-title="([^"]+)"', h):
         link, t = m.groups()
         t = clean(t)
+        # 2026-12-11：标题含“APP用户专享”的是雨果网自家 APP 推广（如
+        #   “APP用户专享！视频课程礼包免费领！”），纯促销信息，本站不收，
+        #   且该文常驻首页会反复入库。规则只拦此窄模式，正常跨境新闻不受影响。
+        if "APP用户专享" in t:
+            continue
         if len(t) >= 6 and link not in seen:
             seen.add(link)
             out.append((t, link, None))
@@ -112,6 +117,8 @@ def scrape_cifnews():
         for m in re.finditer(r'<a[^>]*data-fetch-title="([^"]+)"[^>]*href="(https://www\.cifnews\.com/article/\d+)"', h):
             t, link = m.groups()
             t = clean(t)
+            if "APP用户专享" in t:  # 2026-12-11：雨果网自家 APP 推广，纯促销，不收
+                continue
             if len(t) >= 6 and link not in seen:
                 seen.add(link)
                 out.append((t, link, None))
