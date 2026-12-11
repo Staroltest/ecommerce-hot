@@ -1613,6 +1613,11 @@ GTRENDS_DENY = re.compile(
     #   stltoday 本地商业版文章，人名热搜，不是选品信号，进首页时间线
     #   与热点页。只加 "rob ezell"；代价：含该词的商品热搜也会被拦，接受。---
     r"|rob\s+ezell"
+    # --- 2026-12-12 补：第 120 次漏网（本轮 "cboe volatility index"，首条新闻是
+    #   Yahoo Finance 美股抛售、英伟达下跌文章，股市新闻，不是选品信号，
+    #   金额被 gate 放行，本轮冲进首页精选第 8 名。只加 "cboe volatility
+    #   index"；代价：含该词的商品热搜也会被拦，接受。---
+    r"|cboe\s+volatility\s+index"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
