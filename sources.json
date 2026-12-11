@@ -159,7 +159,7 @@
    "id": "gnews-crossborder",
    "name": "Google 新闻·跨境电商",
    "tier": "T3",
-   "url": "https://news.google.com/rss/search?q=%E8%B7%A8%E5%A2%83%E7%94%B5%E5%95%86%20-%E6%B6%A8%E5%81%9C%20-%E4%B8%AA%E8%82%A1%E6%8E%98%E9%87%91%20-%E6%A6%82%E5%BF%B5%E7%83%AD%E8%82%A1%20-%E4%B8%BB%E5%8A%9B%E8%B5%84%E9%87%91&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+   "url": "https://news.google.com/rss/search?q=%E8%B7%A8%E5%A2%83%E7%94%B5%E5%95%86%20-%E6%B6%A8%E5%81%9C%20-%E4%B8%AA%E8%82%A1%E6%8E%98%E9%87%91%20-%E6%A6%82%E5%BF%B5%E7%83%AD%E8%82%A1%20-%E4%B8%BB%E5%8A%9B%E8%B5%84%E9%87%91%20-%E5%AE%9C%E5%A5%A5&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "category_hint": "xuanpin"
   },
   {
@@ -180,14 +180,14 @@
    "id": "gnews-xuanpin",
    "name": "Google 新闻·跨境选品",
    "tier": "T3",
-   "url": "https://news.google.com/rss/search?q=%E8%B7%A8%E5%A2%83%E9%80%89%E5%93%81%20-%E6%B6%A8%E5%81%9C%20-%E4%B8%AA%E8%82%A1%E6%8E%98%E9%87%91%20-%E6%A6%82%E5%BF%B5%E7%83%AD%E8%82%A1%20-%E4%B8%BB%E5%8A%9B%E8%B5%84%E9%87%91&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+   "url": "https://news.google.com/rss/search?q=%E8%B7%A8%E5%A2%83%E9%80%89%E5%93%81%20-%E6%B6%A8%E5%81%9C%20-%E4%B8%AA%E8%82%A1%E6%8E%98%E9%87%91%20-%E6%A6%82%E5%BF%B5%E7%83%AD%E8%82%A1%20-%E4%B8%BB%E5%8A%9B%E8%B5%84%E9%87%91%20-%E5%AE%9C%E5%A5%A5&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "category_hint": "xuanpin"
   },
   {
    "id": "gnews-amazon-seller",
    "name": "Google 新闻·亚马逊卖家",
    "tier": "T3",
-   "url": "https://news.google.com/rss/search?q=%E4%BA%9A%E9%A9%AC%E9%80%8A%E5%8D%96%E5%AE%B6%20-%E6%B6%A8%E5%81%9C%20-%E4%B8%AA%E8%82%A1%E6%8E%98%E9%87%91%20-%E6%A6%82%E5%BF%B5%E7%83%AD%E8%82%A1%20-%E4%B8%BB%E5%8A%9B%E8%B5%84%E9%87%91&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+   "url": "https://news.google.com/rss/search?q=%E4%BA%9A%E9%A9%AC%E9%80%8A%E5%8D%96%E5%AE%B6%20-%E6%B6%A8%E5%81%9C%20-%E4%B8%AA%E8%82%A1%E6%8E%98%E9%87%91%20-%E6%A6%82%E5%BF%B5%E7%83%AD%E8%82%A1%20-%E4%B8%BB%E5%8A%9B%E8%B5%84%E9%87%91%20-%E5%AE%9C%E5%A5%A5&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
    "category_hint": "xuanpin"
   },
   {
