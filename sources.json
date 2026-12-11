@@ -130,7 +130,7 @@
   {
    "id": "ebrun-scrape",
    "name": "亿邦动力（抓取）",
-   "tier": "T2",
+   "tier": "T3",
    "url": "local:data/feeds/ebrun.xml",
    "category_hint": "xuanpin"
   },
@@ -214,7 +214,7 @@
   {
    "id": "sellersprite-blog",
    "name": "卖家精灵博客",
-   "tier": "T2",
+   "tier": "T1",
    "url": "local:data/feeds/sellersprite.xml",
    "category_hint": "xuanpin"
   },
@@ -242,7 +242,7 @@
   {
    "id": "tokconnect-search",
    "name": "TokConnect TikTok 搜索榜",
-   "tier": "T2",
+   "tier": "T1",
    "url": "local:data/feeds/tokconnect-search.xml",
    "category_hint": "xuanpin"
   },
