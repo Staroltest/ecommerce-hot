@@ -1629,6 +1629,12 @@ GTRENDS_DENY = re.compile(
     #   人名热搜，不是选品信号，进首页与热点页。只加 "gal gadot"；
     #   代价：含该词的商品热搜也会被拦，接受。---
     r"|gal\s+gadot"
+    # --- 2026-12-12 补：第 123 次漏网（本轮 "cruise"，首条新闻是
+    #   Seattle Times Carnival 邮轮公司因废水违规付 1010 万美元，
+    #   旅游/环保罚款新闻，不是选品信号，金额 $10.1M 被 gate 放行，
+    #   冲进热点第 1 名。只加 "wastewater"，不拦 cruise 本身；
+    #   代价：含该词的商品热搜也会被拦，接受。---
+    r"|wastewater"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
