@@ -1624,6 +1624,11 @@ GTRENDS_DENY = re.compile(
     #   toys 被 gate 放行，进热点页。只加 "toys for tots"，不拦
     #   toys 品类本身；代价：含该词的商品热搜也会被拦，接受。---
     r"|toys\s+for\s+tots"
+    # --- 2026-12-12 补：第 122 次漏网（本轮 "gal gadot"，首条新闻是
+    #   CBR Anthony Mackie / Gal Gadot 电影 Triple 9 相关文章，娱乐
+    #   人名热搜，不是选品信号，进首页与热点页。只加 "gal gadot"；
+    #   代价：含该词的商品热搜也会被拦，接受。---
+    r"|gal\s+gadot"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
