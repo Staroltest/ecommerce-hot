@@ -1618,6 +1618,12 @@ GTRENDS_DENY = re.compile(
     #   金额被 gate 放行，本轮冲进首页精选第 8 名。只加 "cboe volatility
     #   index"；代价：含该词的商品热搜也会被拦，接受。---
     r"|cboe\s+volatility\s+index"
+    # --- 2026-12-12 补：第 121 次漏网（本轮 "toys"，首条新闻是
+    #   ABC News 4 "Toys for Tots aims to collect 140k gifts for
+    #   children..."，地方慈善捐赠活动，不是选品信号，标题类目词
+    #   toys 被 gate 放行，进热点页。只加 "toys for tots"，不拦
+    #   toys 品类本身；代价：含该词的商品热搜也会被拦，接受。---
+    r"|toys\s+for\s+tots"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
