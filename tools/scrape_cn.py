@@ -1635,6 +1635,13 @@ GTRENDS_DENY = re.compile(
     #   冲进热点第 1 名。只加 "wastewater"，不拦 cruise 本身；
     #   代价：含该词的商品热搜也会被拦，接受。---
     r"|wastewater"
+    # --- 2026-12-13 补：第 124 次漏网（本轮 "ifc"，首条新闻是
+    #   Punch "World Bank mobilises $5.8bn for Nigeria"，国际金融
+    #   筹资新闻，不是选品信号，金额 $5.8bn 被 gate 放行；重抓时
+    #   首条新闻换成 Nairametrics "IFC pushes for private capital
+    #   to close Nigeria's $100 billion MSME gap"，不含 world bank，
+    #   故同时加 "ifc" 本身；代价：含该词的商品热搜也会被拦，接受。---
+    r"|world\s+bank|ifc"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
