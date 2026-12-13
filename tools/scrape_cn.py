@@ -1642,6 +1642,11 @@ GTRENDS_DENY = re.compile(
     #   to close Nigeria's $100 billion MSME gap"，不含 world bank，
     #   故同时加 "ifc" 本身；代价：含该词的商品热搜也会被拦，接受。---
     r"|world\s+bank|ifc"
+    # --- 2026-12-13 补：第 125 次漏网（本轮 "schd"，首条新闻是
+    #   Yahoo Finance "SCHD Just Extended Its Dividend Streak"，
+    #   股息 ETF 新闻，不是选品信号。只加 "schd / dividend streak"；
+    #   代价：含该词的商品热搜也会被拦，接受。---
+    r"|schd|dividend\s+streak"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
