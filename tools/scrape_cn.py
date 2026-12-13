@@ -1647,6 +1647,12 @@ GTRENDS_DENY = re.compile(
     #   股息 ETF 新闻，不是选品信号。只加 "schd / dividend streak"；
     #   代价：含该词的商品热搜也会被拦，接受。---
     r"|schd|dividend\s+streak"
+    # --- 2026-12-13 补：第 126 次漏网（本轮 "sndk"，首条新闻是
+    #   Yahoo Finance "Here's How $1,000 Invested in SanDisk..."，
+    #   股票投资新闻，不是选品信号，金额 $1,000 被 gate 放行。
+    #   只加 ticker "sndk"，不拦 sandisk 本身；
+    #   代价：含该词的商品热搜也会被拦，接受。---
+    r"|sndk"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
