@@ -65,8 +65,6 @@
   "niche": "Automotive Accessories",
   "niches": [
    "Automotive Accessories",
-   "Outdoor & Survival Gear",
-   "Sports",
    "Travel & Digital Nomad Gear"
   ],
   "margin": "67.76%",
@@ -84,18 +82,17 @@
   "margin": "64.46%",
   "competition": "low"
  },
- "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=5mi9Vy2DL6Xaaz8xNZE8vcW3YAds5ahJ&location=handpicked": {
+ "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=HjapReRkXCimUKmxOsjSlNLwwVrmoIcU&location=handpicked": {
   "kind": "weekly",
   "rank": 1,
   "niche": "Beauty & Personal Care",
   "niches": [
-   "Beauty & Personal Care",
-   "Health, Wellness & Recovery"
+   "Beauty & Personal Care"
   ],
-  "margin": "73.35%",
+  "margin": "72.96%",
   "competition": "low"
  },
- "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=VmdkfrRVSvdlRbRUUcDty4KKBMVz9KTJ&location=handpicked": {
+ "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=Rivc36hV7CR1nQbqS9yT3M80Y80ihnHD&location=handpicked": {
   "kind": "weekly",
   "rank": 1,
   "niche": "Cooking & Kitchen Gadgets",
@@ -103,7 +100,7 @@
    "Cooking & Kitchen Gadgets",
    "Home Improvement & Decor"
   ],
-  "margin": "69.98%",
+  "margin": "72.12%",
   "competition": "low"
  },
  "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=HP5F7PLtTEsrWEQUfTLUPkk8Fs6SWPQQ&location=handpicked": {
@@ -116,14 +113,14 @@
   "margin": "78.07%",
   "competition": "low"
  },
- "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=rKMfyYLb9hXZbbJl36cXqDn52IMYGBgC&location=handpicked": {
+ "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=NXLf9u27U2m1lvnQOoo5X48I9AR2neoH&location=handpicked": {
   "kind": "weekly",
   "rank": 1,
   "niche": "Sustainable Fashion & Apparel",
   "niches": [
    "Sustainable Fashion & Apparel"
   ],
-  "margin": "70.33%",
+  "margin": "69.48%",
   "competition": "low"
  },
  "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=728pOUd6L6rcBKn9UEcDrDBNGzOQPCL3&location=handpicked": {
@@ -146,6 +143,16 @@
   "margin": "68.49%",
   "competition": "low"
  },
+ "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=5mi9Vy2DL6Xaaz8xNZE8vcW3YAds5ahJ&location=handpicked": {
+  "kind": "weekly",
+  "rank": 1,
+  "niche": "Health, Wellness & Recovery",
+  "niches": [
+   "Health, Wellness & Recovery"
+  ],
+  "margin": "74.44%",
+  "competition": "low"
+ },
  "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=vPw9clifVXBWmTE6HcN0RiL4DrlTS8aB&location=handpicked": {
   "kind": "weekly",
   "rank": 1,
@@ -166,14 +173,16 @@
   "margin": "74.01%",
   "competition": "low"
  },
- "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=rtPbzJlIyZ9O5iMPJuanN6UeVKEOjouj&location=handpicked": {
+ "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=gAqKTOLca40sw2xqX8CnShEcCF4zEt0b&location=handpicked": {
   "kind": "weekly",
   "rank": 1,
-  "niche": "Personalized and Custom Gifts",
+  "niche": "Outdoor & Survival Gear",
   "niches": [
-   "Personalized and Custom Gifts"
+   "Outdoor & Survival Gear",
+   "Personalized and Custom Gifts",
+   "Sports"
   ],
-  "margin": "64.51%",
+  "margin": "69.96%",
   "competition": "low"
  },
  "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=8U5BrRj0DGYOfxWLYRStTeRIcksGYQ65&location=handpicked": {
@@ -196,14 +205,14 @@
   "margin": "62.27%",
   "competition": "low"
  },
- "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=NZJqBU3rIl6fLHogy1gHfadRdRKRWpv3&location=handpicked": {
+ "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=lVdO0TzvHtZM1kCjGjhQlvdFiD3Y7doN&location=handpicked": {
   "kind": "weekly",
   "rank": 1,
   "niche": "Seasonal",
   "niches": [
    "Seasonal"
   ],
-  "margin": "71.33%",
+  "margin": "67.85%",
   "competition": "low"
  },
  "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=2rzS7CISYdqyttVQlR6qtdqpmWZUembR&location=handpicked": {
