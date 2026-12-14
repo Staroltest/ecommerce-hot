@@ -1653,6 +1653,13 @@ GTRENDS_DENY = re.compile(
     #   只加 ticker "sndk"，不拦 sandisk 本身；
     #   代价：含该词的商品热搜也会被拦，接受。---
     r"|sndk"
+    # --- 2026-12-14 补：第 127 次漏网（本轮 "asts"，首条新闻是
+    #   Barchart "It's Time for Investors to Reevaluate AST SpaceMobile
+    #   Stock With $1 Billion in Revenue on the Table"，卫星通信股
+    #   投资新闻，不是选品信号，金额 $1 Billion 被 gate 放行。
+    #   只加 ticker "asts / ast spacemobile"；代价：含该词的商品
+    #   热搜也会被拦，接受。---
+    r"|asts|ast\s+spacemobile"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
