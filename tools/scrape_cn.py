@@ -1694,6 +1694,11 @@ GTRENDS_DENY = re.compile(
     #   股票调查新闻，不是选品信号。只加 ticker "nbis / nebius"；
     #   代价：含该词的商品热搜也会被拦，接受。---
     r"|nbis|nebius"
+    # --- 2026-12-15 补：第 129 次漏网（本轮 "teslarati"，首条新闻是
+    #   Yahoo Finance "Musk calls Tesla Christmas release..."，Tesla
+    #   电动车/股票新闻，不是选品信号，christmas/release 救回单字规则。
+    #   只加 "teslarati"；代价：含该词的商品热搜也会被拦，接受。---
+    r"|teslarati"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
