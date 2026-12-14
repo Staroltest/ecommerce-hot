@@ -1660,6 +1660,11 @@ GTRENDS_DENY = re.compile(
     #   只加 ticker "asts / ast spacemobile"；代价：含该词的商品
     #   热搜也会被拦，接受。---
     r"|asts|ast\s+spacemobile"
+    # --- 2026-12-14 补：第 128 次漏网（本轮 "nbis"，首条新闻是
+    #   Yahoo Finance "Nebius Group (NBIS) Draws Investigation"，
+    #   股票调查新闻，不是选品信号。只加 ticker "nbis / nebius"；
+    #   代价：含该词的商品热搜也会被拦，接受。---
+    r"|nbis|nebius"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
