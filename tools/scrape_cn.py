@@ -65,6 +65,29 @@ def clean(text):
     return re.sub(r"\s+", " ", first).strip()
 
 
+# 2026-12-14：亿邦动力/电商报/卖家之家首页混入 31 条纯国内或通用科技
+# 内容（豆包手机、美团自营厨房、贾跃亭造车、快手可灵 IPO 等），与跨境
+# 选品无关且会进首页时间线；上一轮只清 store 后本轮抓取又全部回流，
+# 故在抓取层加窄标题短语拦截（只拦下列具体短语，正常跨境新闻不受
+# 影响；同名平台的跨境新闻若标题恰含这些短语会被拦，可经其余信源进入）。
+DOMESTIC_OFFTOPIC = (
+    "腾讯真有危机", "戴盟机器人", "爱上\u201c喝油\u201d", "豆包手机",
+    "刚融完B+轮", "子午线完成", "AI办公吞噬企业软件",
+    "得物\u201c生活服务\u201d", "华电电商", "特殊配方奶粉",
+    "抖音扩充上门服务", "绝味控股廖记", "降低基金免税门槛",
+    "电商周报：阿里字节", "一份国标为供应商能力", "美团下场做自营厨房",
+    "贾跃亭不干了", "中国快递发展指数", "SAP ERP私有云",
+    "B站AI创造公开赛", "三餐四季，生活百味", "飞猪租车自驾游",
+    "「不如见一面」宠粉", "顺丰华东共享前置仓", "卖碎纸机，年入9亿",
+    "千问办公\u201c应用\u201d上线", "可替你打电话", "快手可灵AI完成股改",
+    "纳斯达克 100指数调整", "纳斯达克100指数调整",
+)
+
+
+def is_domestic_offtopic(t):
+    return any(w in t for w in DOMESTIC_OFFTOPIC)
+
+
 def rfc822(dt):
     return format_datetime(dt.astimezone(CST))
 
@@ -93,6 +116,8 @@ def scrape_ebrun_fixed():
         h, re.S):
         link, y, mo, d, raw = m.groups()
         t = clean(raw)
+        if is_domestic_offtopic(t):  # 2026-12-14 国内跑题窄拦截，见 DOMESTIC_OFFTOPIC
+            continue
         if len(t) >= 6 and link not in seen:
             seen.add(link)
             out.append((t, link, datetime(int(y), int(mo), int(d), 12, tzinfo=CST)))
@@ -141,6 +166,8 @@ def scrape_dsb():
         #   只含“医药”的跨境医药类目/合规新闻不受影响。代价：跨境医药合作
         #   签约类新闻若只经电商报进来也会被拦，可经其余信源进入。
         t_clean = clean(t)
+        if is_domestic_offtopic(t_clean):  # 2026-12-14 国内跑题窄拦截
+            continue
         if "医药" in t_clean and ("签署" in t_clean or "战略合作" in t_clean):
             continue
         # 2026-12-03：奖学金公布、公益助残、无障碍出行、Robotaxi 是纯国内
@@ -202,6 +229,8 @@ def scrape_mjzj():
         link, raw = m.groups()
         link = "https:" + link if link.startswith("//") else link
         t = clean(raw)
+        if is_domestic_offtopic(t):  # 2026-12-14 国内跑题窄拦截，见 DOMESTIC_OFFTOPIC
+            continue
         if len(t) >= 6 and link not in seen:
             seen.add(link)
             out.append((t, link, None))
