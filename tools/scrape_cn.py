@@ -1713,6 +1713,11 @@ GTRENDS_DENY = re.compile(
     #   进 gtrends feed。只加 "kevin o'leary"；代价：含该词的商品
     #   热搜也会被拦，接受。---
     r"|kevin\s+o'?leary"
+    # --- 2026-12-15 补：第 133 次漏网（本轮 "kodansha"，首条新闻是
+    #   toy-people 漫画出版商相关文章，出版/娱乐新闻，不是选品
+    #   信号，进 gtrends feed。只加 "kodansha"；代价：含该词的
+    #   商品热搜也会被拦，接受。---
+    r"|kodansha"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
