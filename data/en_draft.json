@@ -20185,8 +20185,8 @@
   "en_oneliner": "Douyin E-Commerce has published typical violation cases for flower and plant sellers - a compliance checklist for merchants in this category."
  },
  "https://mjzj.com/article/g6xhcz3ataf4": {
-  "en_title": "Amazon Upgrades Image Review: Uploads Now Checked in Real Time - Which Images Should Sellers Watch?",
-  "en_oneliner": "Amazon has upgraded its image review so uploads are checked in real time; sellers should watch which images risk being flagged."
+  "en_title": "Amazon Upgrades Image Review: Uploads to Be Checked in Real Time",
+  "en_oneliner": "Amazon will check listing images in real time on upload, so sellers should audit images that may breach the rules."
  },
  "https://www.dsb.cn/p/01m9j4fbjm75am8m02mregqe3h": {
   "en_title": "Exports Surge: Alibaba International Rolls Out Three Benefits for SMEs Going Global",
@@ -20659,12 +20659,12 @@
   "en_oneliner": "Amazon's updated DPV lets sellers compare quotes from multiple providers in one click, making compliance verification simpler."
  },
  "https://mjzj.com/article/g779872bsv7k": {
-  "en_title": "Customs Declaration Is Not Just Borrowing a Name: What Cross-Border Sellers Should Check Before Shipping Under GACC Announcement No. 167 of 2026",
-  "en_oneliner": "Under the General Administration of Customs' Announcement No. 167 of 2026, cross-border sellers should check declaration requirements before shipping rather than simply borrowing another party's name."
+  "en_title": "Customs Declaration Is Not Borrowing a Name: What Cross-Border Sellers Must Check Before Shipping Under Announcement No. 167 of 2026",
+  "en_oneliner": "Under China's customs Announcement No. 167 of 2026, cross-border sellers should verify declaration compliance before shipping."
  },
  "https://mjzj.com/article/g70b5zr7ma68": {
   "en_title": "New Amazon Spain Rules Due by Dec 24: NIF Tax ID Alone No Longer Accepted",
-  "en_oneliner": "Amazon Spain's new rules must be completed by Dec 24, and a NIF tax ID alone will no longer be accepted, so affected sellers should act promptly."
+  "en_oneliner": "Amazon Spain requires compliance by December 24, and a NIF tax number alone will no longer be accepted."
  },
  "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DUkh4UXVGSUZSWTE5elhnOXZPMHpDVXhZQmFaMWNwYkwtQlVleWJyLWFzOG9teGh6MmFFZDhaZ1ZqUGpqM0VIM1U4SmpreFp1T0hTaG1QZUc?oc=5": {
   "en_title": "Shenzhen Tops Global Cities With 102,588 Amazon Sellers",
@@ -20695,8 +20695,8 @@
   "en_oneliner": "Orders are surging yet gross margin sits at just 5% — sellers need to find which costs are eating the profit."
  },
  "https://mjzj.com/article/g77fmvzqjmrk": {
-  "en_title": "Amazon Announces New Portugal Store, Launching in 2027",
-  "en_oneliner": "Amazon has announced a new Portugal store launching in 2027, expanding its European footprint by another country."
+  "en_title": "Amazon Announces Portugal Marketplace, Launching in 2027",
+  "en_oneliner": "Amazon has announced a Portugal marketplace launching in 2027, expanding its European footprint."
  },
  "https://mjzj.com/article/g75j9p671l34": {
   "en_title": "50 Days to 2027 US FBA Policy: Storage Fees for 181+ Days Jump 3.6x — How to Clear Slow-Moving Stock",
@@ -21268,7 +21268,7 @@
  },
  "https://www.ebrun.com/20261215/728433.shtml": {
   "en_title": "BigCommerce Connects to Google AI Shopping for In-Conversation Checkout",
-  "en_oneliner": "BigCommerce merchants can now let shoppers check out directly inside Google AI shopping conversations."
+  "en_oneliner": "BigCommerce has integrated Google AI shopping so merchants can let shoppers check out directly inside the conversation."
  },
  "https://www.ebrun.com/20261215/728434.shtml": {
   "en_title": "Google AI Mode Launches in Singapore and Hong Kong, Rewriting Shortlist Rules",
@@ -21555,5 +21555,89 @@
  "https://www.sellersprite.com/cn/blog/sellersprite- live-20261221": {
   "en_title": "Hands-On: Using MCP to Automatically Pull Competitor Data and Find a Differentiated Angle",
   "en_oneliner": "A hands-on session shows how to use MCP to automatically collect competitor data and find differentiated product angles."
+ },
+ "https://www.ebrun.com/20261215/728614.shtml": {
+  "en_title": "Muse Shopping Takes Off: Is Meta Reclaiming the E-Commerce Traffic Gateway?",
+  "en_oneliner": "Muse shopping is heating up as Meta uses its AI assistant to win back e-commerce traffic entry points, a channel sellers should watch."
+ },
+ "https://www.cifnews.com/article/190674": {
+  "en_title": "Amazon Upgrades Image Review: Uploads to Be Checked in Real Time",
+  "en_oneliner": "Amazon will check listing images in real time on upload, so sellers should audit images that may breach the rules."
+ },
+ "https://www.cifnews.com/article/190673": {
+  "en_title": "Amazon Backend Update: SKU Traffic and Conversion Data by Mobile and PC",
+  "en_oneliner": "Amazon's seller backend now breaks SKU traffic and conversion down by mobile and PC, helping sellers optimize listings per device."
+ },
+ "https://www.cifnews.com/article/190672": {
+  "en_title": "When AI Auto-Optimizes Google Ads, Which Settings Should Advertisers Control Most?",
+  "en_oneliner": "A guide to the settings advertisers should keep control of when AI automatically optimizes Google Ads campaigns."
+ },
+ "https://www.cifnews.com/article/190671": {
+  "en_title": "2027 Europe FBA Planning: VAT Compliance and Inventory Management Across Seven Countries",
+  "en_oneliner": "Key points for 2027 European FBA planning, covering VAT compliance in seven countries and inventory management."
+ },
+ "https://www.cifnews.com/article/190670": {
+  "en_title": "New Amazon Spain Rules Due by Dec 24: NIF Tax ID Alone No Longer Accepted",
+  "en_oneliner": "Amazon Spain requires compliance by December 24, and a NIF tax number alone will no longer be accepted."
+ },
+ "https://www.cifnews.com/article/190669": {
+  "en_title": "Amazon's Two 2027 Strategic Priorities: Global From Day One and AI Momentum",
+  "en_oneliner": "Amazon's two strategic priorities for 2027 are selling globally from launch and new AI-driven momentum."
+ },
+ "https://www.cifnews.com/article/190668": {
+  "en_title": "Big Change: Amazon Overhauls Its 2027 European Fees",
+  "en_oneliner": "Amazon is making major changes to its 2027 European fees, and sellers should recalculate margins."
+ },
+ "https://www.cifnews.com/article/190667": {
+  "en_title": "Customs Declaration Is Not Borrowing a Name: What Cross-Border Sellers Must Check Before Shipping Under Announcement No. 167 of 2026",
+  "en_oneliner": "Under China's customs Announcement No. 167 of 2026, cross-border sellers should verify declaration compliance before shipping."
+ },
+ "https://www.cifnews.com/article/190665": {
+  "en_title": "Amazon Announces Portugal Marketplace, Launching in 2027",
+  "en_oneliner": "Amazon has announced a Portugal marketplace launching in 2027, expanding its European footprint."
+ },
+ "https://www.cifnews.com/article/190664": {
+  "en_title": "A Niche Category Selling 1.789 Billion Yuan a Year: A Dongguan Factory Goes Public",
+  "en_oneliner": "A Dongguan factory built 1.789 billion yuan in annual sales in an obscure category and has now listed, showing niche demand can scale."
+ },
+ "https://www.cifnews.com/article/190662": {
+  "en_title": "Last Week in Cross-Border E-Commerce: Dec 7-13 Roundup",
+  "en_oneliner": "A roundup of the past week's major cross-border e-commerce developments from December 7 to 13."
+ },
+ "https://www.cifnews.com/article/190661": {
+  "en_title": "Hands-On Case Breakdown: Listing Optimization, Part 1",
+  "en_oneliner": "A practical case study breaking down how to optimize an Amazon listing."
+ },
+ "https://www.cifnews.com/article/190660": {
+  "en_title": "Listing Optimization Part 2: Competitor Breakdown and Pain-Point Positioning in Matcha",
+  "en_oneliner": "Using the matcha category as an example, this case breaks down competitors to find differentiated listing pain points."
+ },
+ "https://www.cifnews.com/article/190659": {
+  "en_title": "How Amazon Operators Can Get AI to Write High-Quality Copy",
+  "en_oneliner": "Practical ways for Amazon operators to use AI for copy that converts while staying compliant."
+ },
+ "https://www.cifnews.com/article/190658": {
+  "en_title": "How Much Reference Value Do Amazon Ads Suggested Bids Really Have?",
+  "en_oneliner": "An assessment of how much weight sellers should give Amazon Ads suggested bid figures."
+ },
+ "https://www.cifnews.com/article/190657": {
+  "en_title": "On Amazon, Don't Mistake Buyers' Reasons for Purchase for Search Keywords",
+  "en_oneliner": "Amazon sellers should not treat buyers' purchase motivations as search keywords when building listings."
+ },
+ "https://www.cifnews.com/article/190656": {
+  "en_title": "French Customs Reply Reveals EORI Validity Risk When Not Clearing in the Issuing Country",
+  "en_oneliner": "A French customs reply warns that an EORI not used for clearance in its issuing country for a long time may lose validity."
+ },
+ "https://www.cifnews.com/article/190655": {
+  "en_title": "Cross-Border Bestselling Water Dispenser Gadget Sued for Infringement (Case 26-CV-02657)",
+  "en_oneliner": "A popular cross-border bottled-water gadget faces an infringement suit, case 26-CV-02657; sellers should check exposure."
+ },
+ "https://www.cifnews.com/article/190654": {
+  "en_title": "Overseas Influencer Marketing: Beating Dreame and Ecovacs to Top the World Again",
+  "en_oneliner": "Overseas influencer marketing helped the brand overtake Dreame and Ecovacs to rank first globally again."
+ },
+ "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90Q2lkZUowSUhDTGp2ZHFhSURCMXV5OGNvb1U3eWYyU01TaXFjWG05Y0JqSFZVRzFNMVJFamM2X2lMMjNQQm9mWU1LSms2MUtfN1RRZlB3?oc=5": {
+  "en_title": "BigCommerce Connects to Google AI Shopping for In-Conversation Checkout",
+  "en_oneliner": "BigCommerce has integrated Google AI shopping so merchants can let shoppers check out directly inside the conversation."
  }
 }
