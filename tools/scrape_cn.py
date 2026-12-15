@@ -1728,6 +1728,11 @@ GTRENDS_DENY = re.compile(
     #   信号，进首页时间线。只加 "mackenzie scott"；代价：含该词的商品
     #   热搜也会被拦，接受。---
     r"|mackenzie\s+scott"
+    # --- 2026-12-16 补：第 136 次漏网（本轮 "cael sanderson"，首条新闻是
+    #   247Sports 摔跤教练挑战与奖金新闻，不是选品信号，金额被 gate
+    #   放行，进首页时间线。只加 "cael sanderson"；代价：含该词的商品
+    #   热搜也会被拦，接受。---
+    r"|cael\s+sanderson"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
