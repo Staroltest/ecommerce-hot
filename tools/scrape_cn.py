@@ -1718,6 +1718,11 @@ GTRENDS_DENY = re.compile(
     #   信号，进 gtrends feed。只加 "kodansha"；代价：含该词的
     #   商品热搜也会被拦，接受。---
     r"|kodansha"
+    # --- 2026-12-16 补：第 134 次漏网（本轮 "otto warmbier"，首条新闻是
+    #   NK News 温比尔家属再获 327 万美元朝鲜关联资金，时政/法律新闻，
+    #   不是选品信号，金额被 gate 放行，进 gtrends feed。只加
+    #   "otto warmbier"；代价：含该词的商品热搜也会被拦，接受。---
+    r"|otto\s+warmbier"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
