@@ -1708,6 +1708,11 @@ GTRENDS_DENY = re.compile(
     #   政治/地产新闻，不是选品信号，进 gtrends feed。只加
     #   "mar a lago"；代价：含该词的商品热搜也会被拦，接受。---
     r"|mar\s+a\s+lago"
+    # --- 2026-12-15 补：第 132 次漏网（本轮 "kevin o'leary"，首条新闻是
+    #   Fortune 住房/房贷利率/AI 文章，名人财经新闻，不是选品信号，
+    #   进 gtrends feed。只加 "kevin o'leary"；代价：含该词的商品
+    #   热搜也会被拦，接受。---
+    r"|kevin\s+o'?leary"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
