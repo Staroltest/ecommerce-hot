@@ -1704,6 +1704,10 @@ GTRENDS_DENY = re.compile(
     #   不是选品信号，进 gtrends feed。只加 "sydney sweeney"；
     #   代价：含该词的商品热搜也会被拦，接受。---
     r"|sydney\s+sweeney"
+    # --- 2026-12-15 补：第 131 次漏网（本轮 "mar a lago"，特朗普庄园
+    #   政治/地产新闻，不是选品信号，进 gtrends feed。只加
+    #   "mar a lago"；代价：含该词的商品热搜也会被拦，接受。---
+    r"|mar\s+a\s+lago"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
