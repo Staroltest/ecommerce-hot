@@ -1723,6 +1723,11 @@ GTRENDS_DENY = re.compile(
     #   不是选品信号，金额被 gate 放行，进 gtrends feed。只加
     #   "otto warmbier"；代价：含该词的商品热搜也会被拦，接受。---
     r"|otto\s+warmbier"
+    # --- 2026-12-16 补：第 135 次漏网（本轮 "mackenzie scott"，首条新闻是
+    #   AP News Mackenzie Scott 向食物银行捐赠的慈善新闻，不是选品
+    #   信号，进首页时间线。只加 "mackenzie scott"；代价：含该词的商品
+    #   热搜也会被拦，接受。---
+    r"|mackenzie\s+scott"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
