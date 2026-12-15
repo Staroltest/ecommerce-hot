@@ -1699,6 +1699,11 @@ GTRENDS_DENY = re.compile(
     #   电动车/股票新闻，不是选品信号，christmas/release 救回单字规则。
     #   只加 "teslarati"；代价：含该词的商品热搜也会被拦，接受。---
     r"|teslarati"
+    # --- 2026-12-15 补：第 130 次漏网（本轮 "sydney sweeney"，首条新闻是
+    #   InStyle 明星黑色蕾丝内衣节日广告文章，娱乐名人穿搭新闻，
+    #   不是选品信号，进 gtrends feed。只加 "sydney sweeney"；
+    #   代价：含该词的商品热搜也会被拦，接受。---
+    r"|sydney\s+sweeney"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
