@@ -1777,6 +1777,11 @@ GTRENDS_DENY = re.compile(
     #   feed。只加 "tracy morgan"；代价：含该词的商品热搜也会被拦，
     #   接受。---
     r"|tracy\s+morgan"
+    # --- 2026-12-16 补：第 138 次漏网（本轮 "lindsey vonn net worth"，
+    #   首条新闻是 Fortune 滑雪运动员 Lindsey Vonn 1600 万美元身家文章，
+    #   名人身家新闻，金额被 gate 放行，冲进热点第 12 名，不是选品信号。
+    #   只加 "lindsey vonn"；代价：含该词的商品热搜也会被拦，接受。---
+    r"|lindsey\s+vonn"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
