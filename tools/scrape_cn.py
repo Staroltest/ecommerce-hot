@@ -1794,6 +1794,11 @@ GTRENDS_DENY = re.compile(
     #   金额被 gate 放行，不是选品信号。只加 "palmer luckey"；代价：含该词
     #   的商品热搜也会被拦，接受。---
     r"|palmer\s+luckey"
+    # --- 2026-12-17 补：第 141 次漏网（本轮 "henry cuellar house ethics"，
+    #   首条新闻是 CBS News 众议院道德委员会 Henry Cuellar 报告，政治新闻，
+    #   不是选品信号。只加 "henry cuellar"；代价：含该词的商品热搜也会被拦，
+    #   接受。---
+    r"|henry\s+cuellar"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
