@@ -95,6 +95,10 @@ DOMESTIC_OFFTOPIC = (
     # store/feed 后抓取又回流，加整题窄拦截；原版已在 store 不受影响。
     "DeepSeek新版本发布：可实现代理购物",
     "亚马逊Amazon Now配送服务扩至美国18州",
+    # 2026-12-16 14:15：本轮新进4条纯国内内容（美团AI浏览器、俞浩
+    # 内部群喊话、淘宝天猫原创饰品、董宇辉直播带货），加窄短语拦截。
+    "美团AI浏览器Tabbit", "曝俞浩内部群", "淘宝天猫加码原创饰品",
+    "董宇辉找到新财路",
 )
 
 
@@ -1747,6 +1751,11 @@ GTRENDS_DENY = re.compile(
     #   放行，进首页时间线。只加 "cael sanderson"；代价：含该词的商品
     #   热搜也会被拦，接受。---
     r"|cael\s+sanderson"
+    # --- 2026-12-16 补：第 137 次漏网（本轮 "tracy morgan"，首条新闻是
+    #   AV Club 剧集影评，影视/明星新闻，不是选品信号，进 gtrends
+    #   feed。只加 "tracy morgan"；代价：含该词的商品热搜也会被拦，
+    #   接受。---
+    r"|tracy\s+morgan"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
