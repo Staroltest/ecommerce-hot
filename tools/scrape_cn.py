@@ -1789,6 +1789,11 @@ GTRENDS_DENY = re.compile(
     #   Apple-Micron 内存供应协议，芯片/股票新闻，不是选品信号，本轮
     #   进热点。只加 "micron"；代价：含该词的商品热搜也会被拦，接受。---
     r"|micron"
+    # --- 2026-12-17 补：第 140 次漏网（本轮 "palmer luckey"，首条新闻是
+    #   Yahoo Finance Palmer Luckey 100 亿美元银行万亿野心，金融/名人新闻，
+    #   金额被 gate 放行，不是选品信号。只加 "palmer luckey"；代价：含该词
+    #   的商品热搜也会被拦，接受。---
+    r"|palmer\s+luckey"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
