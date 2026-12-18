@@ -1856,6 +1856,11 @@ GTRENDS_DENY = re.compile(
     #   （此前 iphone settlement 拦不住此变体）；代价：含该词的商品热搜
     #   也会被拦，接受。---
     r"|apple\s+settlement"
+    # --- 2026-12-19 补：第 144 次漏网（本轮 "nvidia share price outlook
+    #   2031"，首条新闻是 Motley Fool 5000 美元投资 Nvidia 预测，股价/
+    #   投资新闻，金额被 gate 放行，不是选品信号。只加
+    #   "nvidia share price"；代价：含该词的商品热搜也会被拦，接受。---
+    r"|nvidia\s+share\s+price"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
