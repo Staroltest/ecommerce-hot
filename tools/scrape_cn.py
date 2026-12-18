@@ -1840,6 +1840,10 @@ GTRENDS_DENY = re.compile(
     #   不是选品信号。只加 "henry cuellar"；代价：含该词的商品热搜也会被拦，
     #   接受。---
     r"|henry\s+cuellar"
+    # --- 2026-12-18 补：第 142 次漏网（本轮 "florida lottery"，首条新闻是
+    #   Miami Herald 佛州彩票新闻，彩票新闻，不是选品信号。只加
+    #   "florida lottery"；代价：含该词的商品热搜也会被拦，接受。---
+    r"|florida\s+lottery"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
