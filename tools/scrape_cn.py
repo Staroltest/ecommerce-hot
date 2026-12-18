@@ -1850,6 +1850,12 @@ GTRENDS_DENY = re.compile(
     #   Miami Herald 佛州彩票新闻，彩票新闻，不是选品信号。只加
     #   "florida lottery"；代价：含该词的商品热搜也会被拦，接受。---
     r"|florida\s+lottery"
+    # --- 2026-12-18 补：第 143 次漏网（本轮 "apple settlement claim"，首条
+    #   新闻是 Yahoo Tech iPhone 用户可索赔最高 95 美元 Apple 集体和解，
+    #   索赔新闻，金额被 gate 放行，不是选品信号。只加 "apple settlement"
+    #   （此前 iphone settlement 拦不住此变体）；代价：含该词的商品热搜
+    #   也会被拦，接受。---
+    r"|apple\s+settlement"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
