@@ -110,22 +110,20 @@
    "Eco-Friendly Essentials",
    "Smart Home Electronics & Tech Gadgets",
    "Fitness & Exercise",
-   "Health, Wellness & Recovery",
-   "Hobby & Creative Kits"
+   "Health, Wellness & Recovery"
   ],
   "margin": "76.3%",
   "competition": "low"
  },
- "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=rs5RMWWCkww9jmB2BFB2KkCrFHSPDbF5&location=handpicked": {
+ "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=rtHUoDbjTiRTBz9WlYLXpDBtO7WZkMYs&location=handpicked": {
   "kind": "weekly",
   "rank": 1,
   "niche": "Sustainable Fashion & Apparel",
   "niches": [
    "Sustainable Fashion & Apparel",
-   "Jewelry & Watches",
-   "Office & Productivity"
+   "Jewelry & Watches"
   ],
-  "margin": "68.04%",
+  "margin": "70.08%",
   "competition": "low"
  },
  "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=RVY9hezY76NlZUMbQURqaJ15zDAVrzEB&location=handpicked": {
@@ -138,6 +136,17 @@
   "margin": "68.49%",
   "competition": "low"
  },
+ "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=YLLbQknQd7PpwwPO1ADD53oGXOM5fYpP&location=handpicked": {
+  "kind": "weekly",
+  "rank": 1,
+  "niche": "Hobby & Creative Kits",
+  "niches": [
+   "Hobby & Creative Kits",
+   "Tools & DIY Hardware"
+  ],
+  "margin": "66.55%",
+  "competition": "low"
+ },
  "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=WT8I13YYEn4eRyHZ2U85RjhqgxHkKTFy&location=handpicked": {
   "kind": "weekly",
   "rank": 1,
@@ -146,6 +155,16 @@
    "Home Improvement & Decor"
   ],
   "margin": "64.77%",
+  "competition": "low"
+ },
+ "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=rs5RMWWCkww9jmB2BFB2KkCrFHSPDbF5&location=handpicked": {
+  "kind": "weekly",
+  "rank": 1,
+  "niche": "Office & Productivity",
+  "niches": [
+   "Office & Productivity"
+  ],
+  "margin": "72.3%",
   "competition": "low"
  },
  "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=gAqKTOLca40sw2xqX8CnShEcCF4zEt0b&location=handpicked": {
@@ -186,16 +205,6 @@
    "Seasonal"
   ],
   "margin": "67.07%",
-  "competition": "low"
- },
- "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=2rzS7CISYdqyttVQlR6qtdqpmWZUembR&location=handpicked": {
-  "kind": "weekly",
-  "rank": 1,
-  "niche": "Tools & DIY Hardware",
-  "niches": [
-   "Tools & DIY Hardware"
-  ],
-  "margin": "73.08%",
   "competition": "low"
  }
 }
