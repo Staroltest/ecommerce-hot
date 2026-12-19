@@ -1867,6 +1867,10 @@ GTRENDS_DENY = re.compile(
     #   放行，冲进热点第 2 名。只加 "drew barrymore"；代价：含该词的
     #   商品热搜也会被拦，接受这点。---
     r"|drew\s+barrymore"
+    # --- 2026-12-19 补：第 146 次漏网（本轮 "peter thiel"，首条新闻是
+    #   Robb Report 明星豪宅地产盘点，金额/地产被 gate 放行，不是选品
+    #   信号。只加 "peter thiel"；代价：含该词的商品热搜也会被拦，接受。---
+    r"|peter\s+thiel"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
