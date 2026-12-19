@@ -1871,6 +1871,11 @@ GTRENDS_DENY = re.compile(
     #   Robb Report 明星豪宅地产盘点，金额/地产被 gate 放行，不是选品
     #   信号。只加 "peter thiel"；代价：含该词的商品热搜也会被拦，接受。---
     r"|peter\s+thiel"
+    # --- 2026-12-19 补：第 147 次漏网（本轮 "nvidia investment returns
+    #   by 2027"，首条新闻是 Motley Fool Nvidia 股价/投资回报预测，
+    #   投资新闻，不是选品信号。只加 "nvidia investment"；代价：含该词
+    #   的商品热搜也会被拦，接受。---
+    r"|nvidia\s+investment"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
