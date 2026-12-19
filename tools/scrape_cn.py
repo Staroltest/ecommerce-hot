@@ -1861,6 +1861,12 @@ GTRENDS_DENY = re.compile(
     #   投资新闻，金额被 gate 放行，不是选品信号。只加
     #   "nvidia share price"；代价：含该词的商品热搜也会被拦，接受。---
     r"|nvidia\s+share\s+price"
+    # --- 2026-12-19 补：第 145 次漏网（本轮 "drew barrymore"，首条新闻是
+    #   Parade Walmart Beautiful by Drew Barrymore 石器派盘购物文，
+    #   明星人名热搜标题对卖家无选品信息，shopping/walmart 被 gate
+    #   放行，冲进热点第 2 名。只加 "drew barrymore"；代价：含该词的
+    #   商品热搜也会被拦，接受这点。---
+    r"|drew\s+barrymore"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
