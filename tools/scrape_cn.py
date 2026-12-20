@@ -1876,6 +1876,11 @@ GTRENDS_DENY = re.compile(
     #   投资新闻，不是选品信号。只加 "nvidia investment"；代价：含该词
     #   的商品热搜也会被拦，接受。---
     r"|nvidia\s+investment"
+    # --- 2026-12-20 补：第 148 次漏网（本轮 "sugar cookie recipe"，
+    #   首条新闻是 Yahoo Shopping 亚马逊大促购物文，标题里的 sale/deals
+    #   被 gate 放行。食谱热搜不是选品信号。只加 "sugar cookie"；
+    #   代价：含该词的商品热搜也会被拦，接受。---
+    r"|sugar\s+cookie"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
