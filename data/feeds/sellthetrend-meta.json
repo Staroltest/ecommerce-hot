@@ -59,17 +59,14 @@
   "stats": "$14,625 Estimated Monthly Revenue. Buy for $14.09, sell for $29.95, profit $15.86.",
   "month": "Updated for December 2026"
  },
- "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=Vg9u58fpjmdFi6v60Xv4Csqr3eHuS9Dw&location=handpicked": {
+ "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=avYy5asA4Nz2ZDQYBIX1d7G6INeevD17&location=handpicked": {
   "kind": "weekly",
   "rank": 1,
   "niche": "Automotive Accessories",
   "niches": [
-   "Automotive Accessories",
-   "Outdoor & Survival Gear",
-   "Sports",
-   "Travel & Digital Nomad Gear"
+   "Automotive Accessories"
   ],
-  "margin": "68.48%",
+  "margin": "70.03%",
   "competition": "low"
  },
  "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=5k8Z6LpCYYrr4M4hDNk1wXQJSznWpfQ0&location=handpicked": {
@@ -102,17 +99,27 @@
   "margin": "72.12%",
   "competition": "low"
  },
- "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=90N0X9kuIRnzrYXvYpLK5IGZwzeECV8i&location=handpicked": {
+ "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=8pC3T5YGZ5wuuDKM3svQw1YTCHGmW3SD&location=handpicked": {
   "kind": "weekly",
   "rank": 1,
   "niche": "Eco-Friendly Essentials",
   "niches": [
    "Eco-Friendly Essentials",
-   "Smart Home Electronics & Tech Gadgets",
    "Fitness & Exercise",
-   "Health, Wellness & Recovery"
+   "Health, Wellness & Recovery",
+   "Travel & Digital Nomad Gear"
   ],
-  "margin": "76.3%",
+  "margin": "76.64%",
+  "competition": "low"
+ },
+ "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=90N0X9kuIRnzrYXvYpLK5IGZwzeECV8i&location=handpicked": {
+  "kind": "weekly",
+  "rank": 1,
+  "niche": "Smart Home Electronics & Tech Gadgets",
+  "niches": [
+   "Smart Home Electronics & Tech Gadgets"
+  ],
+  "margin": "64.48%",
   "competition": "low"
  },
  "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=rtHUoDbjTiRTBz9WlYLXpDBtO7WZkMYs&location=handpicked": {
@@ -165,6 +172,17 @@
    "Office & Productivity"
   ],
   "margin": "72.3%",
+  "competition": "low"
+ },
+ "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=Vg9u58fpjmdFi6v60Xv4Csqr3eHuS9Dw&location=handpicked": {
+  "kind": "weekly",
+  "rank": 1,
+  "niche": "Outdoor & Survival Gear",
+  "niches": [
+   "Outdoor & Survival Gear",
+   "Sports"
+  ],
+  "margin": "69.38%",
   "competition": "low"
  },
  "https://www.sellthetrend.com/dashboard/products/hand-picked?pid=gAqKTOLca40sw2xqX8CnShEcCF4zEt0b&location=handpicked": {
