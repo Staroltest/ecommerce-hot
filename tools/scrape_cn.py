@@ -1881,6 +1881,11 @@ GTRENDS_DENY = re.compile(
     #   被 gate 放行。食谱热搜不是选品信号。只加 "sugar cookie"；
     #   代价：含该词的商品热搜也会被拦，接受。---
     r"|sugar\s+cookie"
+    # --- 2026-12-21 补：第 149 次漏网（本轮 "s&p 500 retirement wave
+    #   risk"，首条新闻是 MarketWatch 标普500指数基金退休潮风险，
+    #   投资/退休新闻，不是选品信号，金额被 gate 放行。只加
+    #   "retirement wave"；代价：含该词的商品热搜也会被拦，接受。---
+    r"|retirement\s+wave"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
