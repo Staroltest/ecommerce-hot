@@ -1896,6 +1896,11 @@ GTRENDS_DENY = re.compile(
     #   刑事案件新闻不是选品信号。只加 "clavicular"；代价：含该词的
     #   商品热搜也会被拦，接受。---
     r"|clavicular"
+    # --- 2026-12-22 补：第 152 次漏网（本轮 "mark cuban"，首条新闻是
+    #   247WallSt Mark Cuban 1990 年卖公司后 200 万美元投资故事，投资/
+    #   理财新闻，金额被 gate 放行，不是选品信号。只加 "mark cuban"；
+    #   代价：含该词的商品热搜也会被拦，接受。---
+    r"|mark\s+cuban"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
