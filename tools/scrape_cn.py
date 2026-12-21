@@ -1891,6 +1891,11 @@ GTRENDS_DENY = re.compile(
     #   收购 Cars.com，金融并购新闻，不是选品信号，金额/buy 被 gate
     #   放行。只加 "capital one"；代价：含该词的商品热搜也会被拦，接受。---
     r"|capital\s+one"
+    # --- 2026-12-22 补：第 151 次漏网（本轮 "clavicular"，首条新闻是
+    #   NYT 网红 Clavicular 强奸指控出庭新闻，冲进热点第 7 名。网红
+    #   刑事案件新闻不是选品信号。只加 "clavicular"；代价：含该词的
+    #   商品热搜也会被拦，接受。---
+    r"|clavicular"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
