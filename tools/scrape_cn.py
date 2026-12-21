@@ -1886,6 +1886,11 @@ GTRENDS_DENY = re.compile(
     #   投资/退休新闻，不是选品信号，金额被 gate 放行。只加
     #   "retirement wave"；代价：含该词的商品热搜也会被拦，接受。---
     r"|retirement\s+wave"
+    # --- 2026-12-22 补：第 150 次漏网（本轮 "capital one cars.com
+    #   acquisition"，首条新闻是 Yahoo Finance Capital One 9.93 亿美元
+    #   收购 Cars.com，金融并购新闻，不是选品信号，金额/buy 被 gate
+    #   放行。只加 "capital one"；代价：含该词的商品热搜也会被拦，接受。---
+    r"|capital\s+one"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
