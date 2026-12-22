@@ -1917,6 +1917,11 @@ GTRENDS_DENY = re.compile(
     #   放行，不是选品信号。只加 "financial institution hacks"；
     #   代价：含该词的商品热搜也会被拦，接受。---
     r"|financial\s+institution\s+hacks"
+    # --- 2026-12-23 补：第 156 次漏网（本轮 "shilo sanders"，首条新闻是
+    #   USA Today Shilo Sanders 破产审判/大学橄榄球体育新闻，不是选品
+    #   信号，进 gtrends feed。只加 "shilo sanders"；代价：含该词的商品
+    #   热搜也会被拦，接受。---
+    r"|shilo\s+sanders"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
