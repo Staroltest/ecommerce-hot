@@ -1901,6 +1901,10 @@ GTRENDS_DENY = re.compile(
     #   理财新闻，金额被 gate 放行，不是选品信号。只加 "mark cuban"；
     #   代价：含该词的商品热搜也会被拦，接受。---
     r"|mark\s+cuban"
+    # --- 2026-12-22 补：第 153 次漏网（本轮 "peyton manning"，首条新闻是
+    #   Fox News 体育/名人 feud 新闻，45 万美元金额被 gate 放行，不是选品
+    #   信号。只加 "peyton manning"；代价：含该词的商品热搜也会被拦，接受。---
+    r"|peyton\s+manning"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
