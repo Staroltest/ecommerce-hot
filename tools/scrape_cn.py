@@ -1905,6 +1905,12 @@ GTRENDS_DENY = re.compile(
     #   Fox News 体育/名人 feud 新闻，45 万美元金额被 gate 放行，不是选品
     #   信号。只加 "peyton manning"；代价：含该词的商品热搜也会被拦，接受。---
     r"|peyton\s+manning"
+    # --- 2026-12-23 补：第 154 次漏网（本轮 "2027 fed rate hike
+    #   forecast"，首条新闻是 National Mortgage Professional 房贷
+    #   预测文章，宏观金融/房贷新闻，金额被 gate 放行，不是选品
+    #   信号。只加 "fed rate hike"；代价：含该词的商品热搜也会被
+    #   拦，接受。---
+    r"|fed\s+rate\s+hike"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 

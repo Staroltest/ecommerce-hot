@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T15:20:37.867984+00:00",
-  "generated_at_cst": "2026-12-22T15:20:37.867984+00:00",
+  "generated_at": "2026-12-22T16:54:57.818069+00:00",
+  "generated_at_cst": "2026-12-22T16:54:57.818069+00:00",
   "site": "https://ecommerce-hot.pages.dev",
   "site_name": "跨境电商选品HOT",
   "summary": {
-    "pass": 10,
+    "pass": 9,
     "fail": 0,
-    "unknown": 0
+    "unknown": 1
   },
   "checks": [
     {
@@ -19,7 +19,7 @@
       "id": "sitemap",
       "name": "sitemap.xml 完整且 lastmod 可信",
       "status": "pass",
-      "detail": "13554 条 URL；lastmod 共 40 个不同日期；磁盘 HTML 13551 页，漏 0 页。"
+      "detail": "13580 条 URL；lastmod 共 41 个不同日期；磁盘 HTML 13577 页，漏 0 页。"
     },
     {
       "id": "llms",
@@ -60,8 +60,8 @@
     {
       "id": "pages",
       "name": "Cloudflare Pages 镜像已部署新版",
-      "status": "pass",
-      "detail": "https://ecommerce-hot.pages.dev/robots.txt 已含 AI 爬虫名单，镜像与 GitHub 同步。"
+      "status": "unknown",
+      "detail": "无法访问 https://ecommerce-hot.pages.dev（网络异常）。"
     },
     {
       "id": "feed",
