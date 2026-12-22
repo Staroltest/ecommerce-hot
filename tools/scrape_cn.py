@@ -1911,6 +1911,12 @@ GTRENDS_DENY = re.compile(
     #   信号。只加 "fed rate hike"；代价：含该词的商品热搜也会被
     #   拦，接受。---
     r"|fed\s+rate\s+hike"
+    # --- 2026-12-23 补：第 155 次漏网（本轮 "artificial intelligence
+    #   financial institution hacks"，首条新闻是 Futurism 银行遭
+    #   网络攻击损失 2.35 亿美元，金融/网络安全新闻，金额被 gate
+    #   放行，不是选品信号。只加 "financial institution hacks"；
+    #   代价：含该词的商品热搜也会被拦，接受。---
+    r"|financial\s+institution\s+hacks"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
