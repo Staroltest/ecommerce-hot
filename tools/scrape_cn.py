@@ -1927,6 +1927,10 @@ GTRENDS_DENY = re.compile(
     #   不是选品信号，进 gtrends feed。只加 "ea play"；代价：含该词
     #   的商品热搜也会被拦，接受。---
     r"|ea\s+play"
+    # --- 2026-12-23 补：第 158 次漏网（本轮 "economic calendar"，
+    #   首条新闻是 moomoo PPI/零售销售/鹰派美联储，宏观金融日历，
+    #   不是选品信号，进 gtrends feed。只加 "economic calendar"。---
+    r"|economic\s+calendar"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
