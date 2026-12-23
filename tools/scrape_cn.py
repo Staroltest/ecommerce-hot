@@ -170,6 +170,9 @@ DOMESTIC_OFFTOPIC = (
     # 华谊兄弟、小米YU7竞品），加窄拦截防回流。
     "红人电商下半场，抖音的含金量", "娃哈哈员工月薪8块钱",
     "华谊兄弟在崩溃的边缘", "小米YU7最大的对手来了",
+    # 2026-12-24 03:45：雨果网京东/追觅国内融资跑题，加窄拦截防回流；
+    # scrape_cifnews 此前未套用本表，本轮一并补上。
+    "京东出手！追觅终于等来了",
 )
 
 
@@ -224,6 +227,8 @@ def scrape_cifnews():
         #   且该文常驻首页会反复入库。规则只拦此窄模式，正常跨境新闻不受影响。
         if "APP用户专享" in t:
             continue
+        if is_domestic_offtopic(t):
+            continue
         if len(t) >= 6 and link not in seen:
             seen.add(link)
             out.append((t, link, None))
@@ -232,6 +237,8 @@ def scrape_cifnews():
             t, link = m.groups()
             t = clean(t)
             if "APP用户专享" in t:  # 2026-12-11：雨果网自家 APP 推广，纯促销，不收
+                continue
+            if is_domestic_offtopic(t):
                 continue
             if len(t) >= 6 and link not in seen:
                 seen.add(link)
