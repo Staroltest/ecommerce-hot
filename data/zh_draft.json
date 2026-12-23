@@ -23744,9 +23744,6 @@
  "https://www.ebrun.com/20261223/731212.shtml": {
   "zh_oneliner": "李开复给出 2027 年 AI 七个预判，包括产业洗牌、常驻智能体与 Loop 经济学。"
  },
- "https://www.cifnews.com/article/190795": {
-  "zh_oneliner": "京东出手相助，追觅终于等来了“救命钱”。"
- },
  "https://www.dsb.cn/p/01mahc01g959h1mma921r3hth5": {
   "zh_oneliner": "京东追觅自营年终特惠主推安全听音与健康守护类穿戴好物，并提供售后保障。"
  },
@@ -23794,5 +23791,37 @@
  },
  "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVTnVBRGJKVzBnajBrbVJhcEFIMDh2d3ppYTktMkdNdVpoZktPdFVORVUxWC0weGtuc1RKWTlkWnowcmJXMkZZQ2ZWdVB6YVlFNTFUVWMtQ1NjSW55dDNCc2ZMaENRUQ?oc=5": {
   "zh_oneliner": "六合区首个跨境优品选品中心亮相。"
+ },
+ "https://www.supplychaindive.com/news/union-pacific-fumbles-latest-stb-directives-for-norfolk-southern-merger/886639": {
+  "zh_title": "Union Pacific 与 Norfolk Southern 合并再遇监管波折",
+  "zh_oneliner": "美国地面运输委员会称 Union Pacific 未完全执行核查其 CEO 涨价言论的指令，合并审查再添变数。"
+ },
+ "https://www.paymentsdive.com/news/moneygram-fined-over-cyberattack/886737": {
+  "zh_title": "MoneyGram 因网络攻击事件被罚",
+  "zh_oneliner": "这家汇款公司预计向纽约监管当局支付 500 万美元罚款，此前一起网络攻击曾暴露非公开信息。"
+ },
+ "https://www.cifnews.com/article/190803": {
+  "zh_title": "每件降 27 日元，仓储费卡在 6 个月：亚马逊日本站 2027 年这笔账要重算",
+  "zh_oneliner": "每件费用降 27 日元、仓储费周期卡在 6 个月，日本站卖家要重新测算 2027 年的仓储成本。"
+ },
+ "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mU0tkR0VOdVlwQms2ZkEydS1Xc3h1SEJwVGpxWlRiVThxV0lqOUJIQU10c0hjUTZUZzBpTWJPemtONjNfQVFCaW11clVnYWg2c1p5WGRn?oc=5": {
+  "zh_title": "连连数字旗下 LianLian XWorker 正式入驻千问办公应用市场",
+  "zh_oneliner": "连连数字旗下 LianLian XWorker 入驻千问办公应用市场，为跨境商家提供全球经营支持。"
+ },
+ "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1hcmRtUkFYWGU2MjQ3M2JHUVdyODFiMldvNFk0cGZwazhKaEQwVmJaNU5vN0dNYVA3dkdvSFU5djdGSEtJcDVJOWRTS04?oc=5": {
+  "zh_title": "每件降 27 日元，仓储费卡在 6 个月：亚马逊日本站 2027 年这笔账要重算",
+  "zh_oneliner": "每件费用降 27 日元、仓储费周期卡在 6 个月，日本站卖家要重新测算 2027 年的仓储成本。"
+ },
+ "https://www.chanmama.com/yunyingquan/article/3894.html": {
+  "zh_title": "生鲜蔬果带货视频榜点赞高为何不爆单？蝉妈妈：苹果禽蛋占7席转化错位",
+  "zh_oneliner": "蝉妈妈抖音带货视频榜显示，生鲜蔬果高点赞未必带来爆单，苹果与禽蛋占7席、转化出现错位。"
+ },
+ "https://www.chanmama.com/yunyingquan/article/3893.html": {
+  "zh_title": "医药保健视频榜销量高为何销售额低？蝉妈妈带货视频榜29.9元美瞳与短剧模式分化",
+  "zh_oneliner": "蝉妈妈抖音带货视频榜显示，医药保健销量高但销售额低，29.9元美瞳与短剧带货模式出现分化。"
+ },
+ "https://www.chanmama.com/yunyingquan/article/3892.html": {
+  "zh_title": "食品饮料高赞为何不转化？蝉妈妈带货视频榜低互动场景内容扛起百万销",
+  "zh_oneliner": "蝉妈妈抖音带货视频榜显示，食品饮料高点赞未必转化，低互动的场景内容反而扛起百万级销量。"
  }
 }
