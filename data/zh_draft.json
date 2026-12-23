@@ -23499,7 +23499,7 @@
   "zh_oneliner": "出差时用笔记本异地登录亚马逊店铺存在风险，卖家需注意规避。"
  },
  "https://www.ebrun.com/20261223/731236.shtml": {
-  "zh_oneliner": "重庆秀山推出六条电商扶持措施，平台最高可获600万元奖励。"
+  "zh_oneliner": "重庆秀山推出六条电商扶持措施，平台最高可获 600 万元奖励。"
  },
  "https://www.ebrun.com/20261223/731191.shtml": {
   "zh_oneliner": "AI推动智能硬件从功能升级转向体验重塑，为产品打开溢价空间。"
@@ -23683,5 +23683,116 @@
  },
  "https://www.cifnews.com/article/190797": {
   "zh_oneliner": "雨果网拆解亚马逊 3 款成熟品类爆品，指出抓住情感需求仍能在红海品类中找到选品机会。"
+ },
+ "https://www.retaildive.com/news/jc-penney-falls-further-behind-q3-sales-plummet/886692": {
+  "zh_title": "J.C. Penney 三季度销售大跌，进一步掉队",
+  "zh_oneliner": "J.C. Penney 三季度销售额大幅下滑，与竞争对手的差距继续拉大。"
+ },
+ "https://myamazonguy.com/seller-central/amazon-list-price-vs-selling-price": {
+  "zh_title": "售价不等于标价，混为一谈会拉低转化率",
+  "zh_oneliner": "把亚马逊售价与标价（List Price）当成一回事，会直接伤害 listing 的转化率。"
+ },
+ "https://myamazonguy.com/seo/how-is-ai-changing-amazon-search-results": {
+  "zh_title": "AI 如何改变亚马逊搜索结果？2026 年的 5 个变化",
+  "zh_oneliner": "AI 正在重塑亚马逊搜索结果的呈现方式，卖家需要关注 2026 年的五大变化。"
+ },
+ "https://www.ebrun.com/20261222/731126.shtml": {
+  "zh_oneliner": "企业想再靠薅羊毛占便宜，空间正在越来越小。"
+ },
+ "https://www.ebrun.com/20261223/731167.shtml": {
+  "zh_oneliner": "文章质疑 Anthropic 的安全约束只加在别人身上。"
+ },
+ "https://www.ebrun.com/20261223/731240.shtml": {
+  "zh_oneliner": "京东年货节定档 1 月 14 日，公布四大核心玩法。"
+ },
+ "https://www.ebrun.com/20261223/731166.shtml": {
+  "zh_oneliner": "华润万家更换负责人，新帅面临机遇与挑战。"
+ },
+ "https://www.ebrun.com/20261223/731199.shtml": {
+  "zh_oneliner": "亿邦智库认为行业加速是真实的，洗牌仍在初期，焦虑的主体也需重新定位。"
+ },
+ "https://www.ebrun.com/20261223/731197.shtml": {
+  "zh_oneliner": "小红书种草直达打通微信小程序，有品牌称 ROI 效率提升超过 3 倍。"
+ },
+ "https://www.ebrun.com/20261223/731163.shtml": {
+  "zh_oneliner": "文章解读刘强东近期打出的“浪漫牌”。"
+ },
+ "https://www.ebrun.com/20261223/731037.shtml": {
+  "zh_oneliner": "胖东来放弃上亿元利润即将关店，客流暴涨排起长龙。"
+ },
+ "https://www.ebrun.com/20261222/731137.shtml": {
+  "zh_oneliner": "驼奶粉已占成人奶粉市场 35% 份额，京东超市升级品质认证标准。"
+ },
+ "https://www.ebrun.com/20261222/731035.shtml": {
+  "zh_oneliner": "AI Agent 进入生产深水区，火山引擎建成承载其落地的“新码头”。"
+ },
+ "https://www.ebrun.com/20261222/731115.shtml": {
+  "zh_oneliner": "具身智能的下一个故事是 RSI，它正在走出实验室。"
+ },
+ "https://www.ebrun.com/20261222/731101.shtml": {
+  "zh_oneliner": "OpenAI 官方参加 RoboColiseum II 评测，GPT-Ada 以 58.4 分排名第一。"
+ },
+ "https://www.ebrun.com/20261222/731098.shtml": {
+  "zh_oneliner": "五粮液加码即时零售，计划建 1000 家品牌官方旗舰前置仓。"
+ },
+ "https://www.ebrun.com/20261222/731091.shtml": {
+  "zh_oneliner": "京东升级商机中心，商家可用 AI 挖掘选品机会。"
+ },
+ "https://www.ebrun.com/20261222/731090.shtml": {
+  "zh_oneliner": "成立 5 年完成 7 轮融资，未名拾光获 2 亿元 C 轮融资。"
+ },
+ "https://www.ebrun.com/20261223/731212.shtml": {
+  "zh_oneliner": "李开复给出 2027 年 AI 七个预判，包括产业洗牌、常驻智能体与 Loop 经济学。"
+ },
+ "https://www.cifnews.com/article/190795": {
+  "zh_oneliner": "京东出手相助，追觅终于等来了“救命钱”。"
+ },
+ "https://www.dsb.cn/p/01mahc01g959h1mma921r3hth5": {
+  "zh_oneliner": "京东追觅自营年终特惠主推安全听音与健康守护类穿戴好物，并提供售后保障。"
+ },
+ "https://www.dsb.cn/p/01mah9k6jpg4njt10wb1mdtaez": {
+  "zh_oneliner": "李斌公开炮轰折叠方向盘的设计。"
+ },
+ "https://www.dsb.cn/p/01mah7atzwywepg6p7shdbmfc0": {
+  "zh_oneliner": "向华强与儿子向佑世纪大和解，一家人终于团聚。"
+ },
+ "https://www.dsb.cn/p/01mah6dpjwtj3nh88n3q0ems79": {
+  "zh_oneliner": "郑钦文爱上投资，其背后的高人浮出水面。"
+ },
+ "https://www.dsb.cn/p/01mah667h55ffatqrj5wdcykb0": {
+  "zh_oneliner": "黄仁勋最新发声，称自己为婚外情感到羞耻。"
+ },
+ "https://www.dsb.cn/p/01mah5ykvnh1j2njy5wcpa2svs": {
+  "zh_oneliner": "马斯克给全国小朋友发红包，一出手就是 200 亿。"
+ },
+ "https://www.dsb.cn/p/01magwcjgtdb2qbewdk6pcb0rt": {
+  "zh_oneliner": "马斯克赌对了，人类航天正在告别一次性时代。"
+ },
+ "https://www.dsb.cn/p/01mah5347y56088fcxxj9wh65d": {
+  "zh_oneliner": "为做好上万家店的咖啡生意，古茗用上了千问办公。"
+ },
+ "https://www.dsb.cn/p/01mah4vr9cm13j4skj19eaf7hm": {
+  "zh_oneliner": "税务部门公告提醒潘石屹妻子潘张欣报税。"
+ },
+ "https://www.dsb.cn/p/01mah34vczfwxyw6tmxpkwdn7t": {
+  "zh_oneliner": "百度搭子发布企业级主动服务助理“小搭”。"
+ },
+ "https://www.dsb.cn/p/01mah0jycv4ve50rpye6kej832": {
+  "zh_oneliner": "抖音生活服务年内运动健身支付交易额同比增长 98%。"
+ },
+ "https://www.dsb.cn/p/01magzb25745vdw5zz1fgg0w74": {
+  "zh_oneliner": "天猫数据显示，冬至低糖低卡汤圆搜索量增长翻倍。"
+ },
+ "https://www.dsb.cn/p/01magrq7fmbtkp5g4eddc77e0k": {
+  "zh_oneliner": "SpaceX 打破世界纪录，马斯克再被推上神坛。"
+ },
+ "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nTm9WbER1REpLUU9CZVozUlB0NmdRbEtFVUhITEJKbEFEaU5TVkZFYzQtU0d5MFhQMmdJYnRnaHk3QkF3QTlrVlB4MXBISExmZ05qVzRB?oc=5": {
+  "zh_oneliner": "AI 订单暴涨 6.6 倍、流量换道，跨境商家如何卡住新入口成为焦点。"
+ },
+ "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UbEdyQ1daWUVnUHpid3FIZkZDSU9IejExS1NXcGlEclBiRkJ6TE5tODlKeFpWZzVEYXF0OWhwdDA0TTVndHJ5U2tjTGZNV2pZaXBMcjBB?oc=5": {
+  "zh_oneliner": "京东年货节满 200 减 30，小红书种草直达 ROI 涨 3 倍。"
+ },
+ "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVTnVBRGJKVzBnajBrbVJhcEFIMDh2d3ppYTktMkdNdVpoZktPdFVORVUxWC0weGtuc1RKWTlkWnowcmJXMkZZQ2ZWdVB6YVlFNTFUVWMtQ1NjSW55dDNCc2ZMaENRUQ?oc=5": {
+  "zh_oneliner": "六合区首个跨境优品选品中心亮相。"
  }
 }
