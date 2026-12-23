@@ -1922,6 +1922,11 @@ GTRENDS_DENY = re.compile(
     #   信号，进 gtrends feed。只加 "shilo sanders"；代价：含该词的商品
     #   热搜也会被拦，接受。---
     r"|shilo\s+sanders"
+    # --- 2026-12-23 补：第 157 次漏网（本轮 "ea"，首条新闻是
+    #   The Inventory EA Play 12个月 Xbox 会员促销，游戏订阅促销，
+    #   不是选品信号，进 gtrends feed。只加 "ea play"；代价：含该词
+    #   的商品热搜也会被拦，接受。---
+    r"|ea\s+play"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
