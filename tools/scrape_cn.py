@@ -1987,6 +1987,10 @@ GTRENDS_DENY = re.compile(
     #   Philadelphia Business Journal PECO 东北费城仓库被收购，
     #   电力公司地产新闻，不是选品信号。只加 "peco"。---
     r"|peco"
+    # --- 2026-12-24 补：第 162 次漏网（本轮 "powerball numbers"，首条新闻是
+    #   USA Today Powerball 中奖号码，彩票新闻，money/lottery 路径被 gate
+    #   放行，不是选品信号。只加 "powerball"。---
+    r"|powerball"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
