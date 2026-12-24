@@ -1946,6 +1946,12 @@ GTRENDS_DENY = re.compile(
     #   首条新闻是 moomoo PPI/零售销售/鹰派美联储，宏观金融日历，
     #   不是选品信号，进 gtrends feed。只加 "economic calendar"。---
     r"|economic\s+calendar"
+    # --- 2026-12-24 补：第 159 次漏网（本轮 "bre tiesi before"，首条新闻是
+    #   The Tab 网红 Bre Tiesi 花费逾 10 万美元整形改造外貌，金额 "$100k"
+    #   被 gate 的 $+数字规则当成商品价格信号放行，冲进热点第 8 名。
+    #   网红整形八卦不是选品信号。只加 "bre tiesi"；gate 里的 $+数字
+    #   保留，真实价格热搜不受影响。---
+    r"|bre\s+tiesi"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 

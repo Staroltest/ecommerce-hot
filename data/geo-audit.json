@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T03:51:20.380840+00:00",
-  "generated_at_cst": "2026-12-24T03:51:20.380840+00:00",
+  "generated_at": "2026-12-24T04:24:14.158668+00:00",
+  "generated_at_cst": "2026-12-24T04:24:14.158668+00:00",
   "site": "https://ecommerce-hot.pages.dev",
   "site_name": "跨境电商选品HOT",
   "summary": {
@@ -19,7 +19,7 @@
       "id": "sitemap",
       "name": "sitemap.xml 完整且 lastmod 可信",
       "status": "pass",
-      "detail": "14088 条 URL；lastmod 共 42 个不同日期；磁盘 HTML 14085 页，漏 0 页。"
+      "detail": "14096 条 URL；lastmod 共 42 个不同日期；磁盘 HTML 14093 页，漏 0 页。"
     },
     {
       "id": "llms",
