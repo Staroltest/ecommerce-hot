@@ -1997,6 +1997,9 @@ GTRENDS_DENY = re.compile(
     #   信号。只加 "scratch off"；代价：scratch-off 地图/海报类商品
     #   热搜也会被拦，接受。---
     r"|scratch[-\s]off"
+    # --- 2026-12-25 补：第 165/166 次漏网（本轮 "the view" 电视节目、
+    #   "market close today" 股市收盘，均非选品信号）。---
+    r"|the\s+view\b|market\s+close"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
