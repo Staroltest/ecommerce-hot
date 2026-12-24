@@ -1991,6 +1991,12 @@ GTRENDS_DENY = re.compile(
     #   USA Today Powerball 中奖号码，彩票新闻，money/lottery 路径被 gate
     #   放行，不是选品信号。只加 "powerball"。---
     r"|powerball"
+    # --- 2026-12-24 补：第 164 次漏网（本轮 "500000 scratch off sold
+    #   before christmas"，首条新闻是 fox8 本地商店圣诞前售出 50 万美元
+    #   刮刮乐彩票，金额被 gate 放行冲进热点第 8 名，彩票新闻不是选品
+    #   信号。只加 "scratch off"；代价：scratch-off 地图/海报类商品
+    #   热搜也会被拦，接受。---
+    r"|scratch[-\s]off"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
