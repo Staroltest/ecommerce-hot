@@ -2040,6 +2040,11 @@ GTRENDS_DENY = re.compile(
     # --- 2026-12-25 补：第 165/166 次漏网（本轮 "the view" 电视节目、
     #   "market close today" 股市收盘，均非选品信号）。---
     r"|the\s+view\b|market\s+close"
+    # --- 2026-12-25 补：第 167 次漏网（本轮 "is stop and shop open on
+    #   christmas"，首条新闻是 WWLP 西马萨诸塞零售商圣诞夜提前关门，
+    #   门店营业时间新闻，同 #48/#54，不是选品信号。只加
+    #   "open on christmas" 固定短语。---
+    r"|open\s+on\s+christmas"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
