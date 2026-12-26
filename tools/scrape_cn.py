@@ -2045,6 +2045,10 @@ GTRENDS_DENY = re.compile(
     #   门店营业时间新闻，同 #48/#54，不是选品信号。只加
     #   "open on christmas" 固定短语。---
     r"|open\s+on\s+christmas"
+    # --- 2026-12-26 补：第 168 次漏网（本轮 "martin short"，首条新闻是
+    #   Allrecipes 名人生吃西红柿的食谱/娱乐新闻，冲进热点第 4 名，
+    #   不是选品信号。只加 "martin short" 人名短语。---
+    r"|martin\s+short"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
