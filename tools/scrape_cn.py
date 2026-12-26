@@ -2051,6 +2051,11 @@ GTRENDS_DENY = re.compile(
     #   Allrecipes 名人生吃西红柿的食谱/娱乐新闻，冲进热点第 4 名，
     #   不是选品信号。只加 "martin short" 人名短语。---
     r"|martin\s+short"
+    # --- 2026-12-26 补：第 169 次漏网（本轮 "what time does walmart
+    #   open today"，首条新闻是 Fast Company 圣诞节各零售商营业/关门
+    #   时间汇总，门店营业时间新闻，同 #167，不是选品信号，冲进热点。
+    #   只加 "what time does ... open" 与 "what's open and closed" 短语。---
+    r"|what\s+time\s+does\s+\w+\s+open|what'?s\s+open\s+and\s+closed"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
