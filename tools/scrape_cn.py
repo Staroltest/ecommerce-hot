@@ -2058,6 +2058,10 @@ GTRENDS_DENY = re.compile(
     #   时间汇总，门店营业时间新闻，同 #167，不是选品信号，冲进热点。
     #   只加 "what time does ... open" 与 "what's open and closed" 短语。---
     r"|what\s+time\s+does\s+\w+\s+open|what'?s\s+open\s+and\s+closed"
+    # --- 2026-12-26 补：第 170 次漏网（本轮 "gutfeld!"，首条新闻是
+    #   Yahoo Entertainment Greg Gutfeld 谈父亲的娱乐访谈，冲进热点
+    #   第 3 名，不是选品信号。只加 "gutfeld"。---
+    r"|gutfeld"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
