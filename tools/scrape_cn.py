@@ -2062,6 +2062,10 @@ GTRENDS_DENY = re.compile(
     #   Yahoo Entertainment Greg Gutfeld 谈父亲的娱乐访谈，冲进热点
     #   第 3 名，不是选品信号。只加 "gutfeld"。---
     r"|gutfeld"
+    # --- 2026-12-27 补：第 171 次漏网（本轮 "xrp ledger"，首条新闻是
+    #   CryptoSlate 关于销毁 Ripple 持仓的加密货币新闻，不是选品
+    #   信号。只加 "xrp ledger" 短语。---
+    r"|xrp\s+ledger"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
