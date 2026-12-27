@@ -2066,6 +2066,11 @@ GTRENDS_DENY = re.compile(
     #   CryptoSlate 关于销毁 Ripple 持仓的加密货币新闻，不是选品
     #   信号。只加 "xrp ledger" 短语。---
     r"|xrp\s+ledger"
+    # --- 2026-12-27 补：第 172 次漏网（本轮 "mandy moore"，首条新闻是
+    #   People 明星女儿对时尚没兴趣的娱乐八卦，URL 里的 fashion 类目词
+    #   把人名规则救回又通过 gate，冲进热点第 4 名，不是选品信号。
+    #   只加 "mandy moore" 人名短语；代价：含该词的商品热搜也会被拦，接受。---
+    r"|mandy\s+moore"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
