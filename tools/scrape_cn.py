@@ -2071,6 +2071,11 @@ GTRENDS_DENY = re.compile(
     #   把人名规则救回又通过 gate，冲进热点第 4 名，不是选品信号。
     #   只加 "mandy moore" 人名短语；代价：含该词的商品热搜也会被拦，接受。---
     r"|mandy\s+moore"
+    # --- 2026-12-27 补：第 173 次漏网（本轮 "nvidia stocks"，首条新闻是
+    #   Motley Fool 关于 3000 美元投资英伟达的股票投资预测，URL 里的
+    #   usd3-000 金额通过 gate，不是选品信号。只加 "nvidia stocks" 短语；
+    #   代价：含该词的商品热搜也会被拦，接受。---
+    r"|nvidia\s+stocks"
     r"|spacex|starship|nasa|astronaut|astronauts|rocket\s+launch|space\s+launch|spacecraft|falcon\s+9|falcon\s+heavy|blue\s+origin|stock\s+sales?)\b",
     re.I)
 
